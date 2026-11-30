@@ -4,8 +4,8 @@
     "model": "project_causality:block/stainless_steel_casing",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -3880756
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

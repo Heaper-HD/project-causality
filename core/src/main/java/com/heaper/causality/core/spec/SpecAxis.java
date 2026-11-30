@@ -51,7 +51,7 @@ public record SpecAxis(String id, String unit, boolean higherIsBetter) {
     public static final Codec<SpecAxis> CODEC = Codec.STRING.comapFlatMap(
             id -> find(id)
                     .map(DataResult::success)
-                    .orElseGet(() -> DataResult.error(() -> "unkown spec axis: " + id)),
+                    .orElseGet(() -> DataResult.error(() -> "unknown spec axis: " + id)),
             SpecAxis::id);
 
     public String describe() {

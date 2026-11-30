@@ -1,7 +1,6 @@
 package com.heaper.causality.client.appearance;
 
 import com.heaper.causality.core.material.MaterialForm;
-import com.mojang.datafixers.kinds.App;
 import org.jspecify.annotations.Nullable;
 
 import java.util.*;
@@ -44,10 +43,12 @@ public record Appearance(
 
     public List<Layer> layers(MaterialForm form) {
         Layer base = exclusives.get(form);
-        if (base == null && habit != null && habit.appliesTo(form))
-            base = habit.layerFor(form);
-        if (base == null)
-            base = Layer.of(basePath(form));
+        boolean habitBase = base == null && habit != null && habit.appliesTo(form);
+
+        if (habitBase) base = habit.layerFor(form);
+        if (base == null) base = Layer.of(basePath(form));
+
+        String silhouette = habitBase ? habit.id() : set.folder();
 
         if (inclusion == null && decorations.isEmpty()) return List.of(base);
 
@@ -55,11 +56,11 @@ public record Appearance(
         result.add(base);
 
         if (inclusion != null && inclusion.appliesTo(form))
-            result.add(inclusion.layerFor(form));
+            result.add(inclusion.layerFor(silhouette, form));
 
         for (Decoration d : decorations) {
             if (result.size() >= MAX_LAYERS) break;
-            if (d.appliesTo(form)) result.add(d.layerFor(form));
+            if (d.appliesTo(form)) result.add(d.layerFor(silhouette, form));
         }
 
         return List.copyOf(result);

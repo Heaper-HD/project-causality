@@ -1,0 +1,49 @@
+{
+  "$schema": "./appearances.schema.json",
+  "materials": {
+    "bronze": {
+      "set": "cast",
+      "color": "#C08048",
+      "decorations": [
+        "patina"
+      ]
+    },
+    "brass": {
+      "set": "cast",
+      "color": "#D4B85A",
+      "decorations": [
+        "tarnish"
+      ]
+    },
+    "pig_iron": {
+      "set": "cast",
+      "color": "#6A5A50",
+      "decorations": [
+        "sooted"
+      ]
+    },
+    "steel": {
+      "set": "metallic",
+      "color": "#8A8A92",
+      "decorations": [
+        "mill_scale"
+      ]
+    },
+    "stainless_steel": {
+      "set": "shiny",
+      "color": "#C4C8CC"
+    },
+    "cupronickel": {
+      "set": "metallic",
+      "color": "#C8A898"
+    },
+    "nichrome": {
+      "set": "metallic",
+      "color": "#9A9A88"
+    },
+    "titanium_alloy": {
+      "set": "metallic",
+      "color": "#B8A8C0"
+    }
+  }
+}

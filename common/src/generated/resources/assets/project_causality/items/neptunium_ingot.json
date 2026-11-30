@@ -4,8 +4,8 @@
     "model": "project_causality:item/neptunium_ingot",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -10840406
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

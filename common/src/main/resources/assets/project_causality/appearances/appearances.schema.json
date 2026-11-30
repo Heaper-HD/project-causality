@@ -1,0 +1,828 @@
+{
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Causality material appearances",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "materials": {
+      "type": "object",
+      "properties": {
+        "hydrogen": {
+          "$ref": "#/$defs/appearance"
+        },
+        "helium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "lithium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "beryllium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "boron": {
+          "$ref": "#/$defs/appearance"
+        },
+        "carbon": {
+          "$ref": "#/$defs/appearance"
+        },
+        "nitrogen": {
+          "$ref": "#/$defs/appearance"
+        },
+        "oxygen": {
+          "$ref": "#/$defs/appearance"
+        },
+        "fluorine": {
+          "$ref": "#/$defs/appearance"
+        },
+        "neon": {
+          "$ref": "#/$defs/appearance"
+        },
+        "sodium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "magnesium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "aluminium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "silicon": {
+          "$ref": "#/$defs/appearance"
+        },
+        "phosphorus": {
+          "$ref": "#/$defs/appearance"
+        },
+        "sulfur": {
+          "$ref": "#/$defs/appearance"
+        },
+        "chlorine": {
+          "$ref": "#/$defs/appearance"
+        },
+        "argon": {
+          "$ref": "#/$defs/appearance"
+        },
+        "potassium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "calcium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "scandium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "titanium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "vanadium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "chromium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "manganese": {
+          "$ref": "#/$defs/appearance"
+        },
+        "iron": {
+          "$ref": "#/$defs/appearance"
+        },
+        "cobalt": {
+          "$ref": "#/$defs/appearance"
+        },
+        "nickel": {
+          "$ref": "#/$defs/appearance"
+        },
+        "copper": {
+          "$ref": "#/$defs/appearance"
+        },
+        "zinc": {
+          "$ref": "#/$defs/appearance"
+        },
+        "gallium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "germanium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "arsenic": {
+          "$ref": "#/$defs/appearance"
+        },
+        "selenium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "bromine": {
+          "$ref": "#/$defs/appearance"
+        },
+        "krypton": {
+          "$ref": "#/$defs/appearance"
+        },
+        "rubidium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "strontium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "yttrium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "zirconium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "niobium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "molybdenum": {
+          "$ref": "#/$defs/appearance"
+        },
+        "technetium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "ruthenium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "rhodium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "palladium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "silver": {
+          "$ref": "#/$defs/appearance"
+        },
+        "cadmium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "indium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "tin": {
+          "$ref": "#/$defs/appearance"
+        },
+        "antimony": {
+          "$ref": "#/$defs/appearance"
+        },
+        "tellurium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "iodine": {
+          "$ref": "#/$defs/appearance"
+        },
+        "xenon": {
+          "$ref": "#/$defs/appearance"
+        },
+        "caesium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "barium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "lanthanum": {
+          "$ref": "#/$defs/appearance"
+        },
+        "cerium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "praseodymium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "neodymium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "promethium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "samarium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "europium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "gadolinium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "terbium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "dysprosium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "holmium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "erbium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "thulium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "ytterbium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "lutetium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "hafnium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "tantalum": {
+          "$ref": "#/$defs/appearance"
+        },
+        "tungsten": {
+          "$ref": "#/$defs/appearance"
+        },
+        "rhenium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "osmium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "iridium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "platinum": {
+          "$ref": "#/$defs/appearance"
+        },
+        "gold": {
+          "$ref": "#/$defs/appearance"
+        },
+        "mercury": {
+          "$ref": "#/$defs/appearance"
+        },
+        "thallium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "lead": {
+          "$ref": "#/$defs/appearance"
+        },
+        "bismuth": {
+          "$ref": "#/$defs/appearance"
+        },
+        "polonium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "astatine": {
+          "$ref": "#/$defs/appearance"
+        },
+        "radon": {
+          "$ref": "#/$defs/appearance"
+        },
+        "francium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "radium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "actinium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "thorium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "protactinium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "uranium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "neptunium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "plutonium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "americium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "curium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "berkelium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "californium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "einsteinium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "fermium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "mendelevium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "nobelium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "lawrencium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "rutherfordium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "dubnium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "seaborgium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "bohrium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "hassium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "meitnerium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "darmstadtium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "roentgenium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "copernicium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "nihonium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "flerovium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "moscovium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "livermorium": {
+          "$ref": "#/$defs/appearance"
+        },
+        "tennessine": {
+          "$ref": "#/$defs/appearance"
+        },
+        "oganesson": {
+          "$ref": "#/$defs/appearance"
+        },
+        "bronze": {
+          "$ref": "#/$defs/appearance"
+        },
+        "brass": {
+          "$ref": "#/$defs/appearance"
+        },
+        "pig_iron": {
+          "$ref": "#/$defs/appearance"
+        },
+        "steel": {
+          "$ref": "#/$defs/appearance"
+        },
+        "stainless_steel": {
+          "$ref": "#/$defs/appearance"
+        },
+        "cupronickel": {
+          "$ref": "#/$defs/appearance"
+        },
+        "nichrome": {
+          "$ref": "#/$defs/appearance"
+        },
+        "titanium_alloy": {
+          "$ref": "#/$defs/appearance"
+        },
+        "hematite": {
+          "$ref": "#/$defs/appearance"
+        },
+        "magnetite": {
+          "$ref": "#/$defs/appearance"
+        },
+        "silica": {
+          "$ref": "#/$defs/appearance"
+        },
+        "alumina": {
+          "$ref": "#/$defs/appearance"
+        },
+        "chalcopyrite": {
+          "$ref": "#/$defs/appearance"
+        },
+        "pyrite": {
+          "$ref": "#/$defs/appearance"
+        },
+        "cassiterite": {
+          "$ref": "#/$defs/appearance"
+        },
+        "rutile": {
+          "$ref": "#/$defs/appearance"
+        },
+        "titanium_tetrachloride": {
+          "$ref": "#/$defs/appearance"
+        },
+        "magnesium_chloride": {
+          "$ref": "#/$defs/appearance"
+        },
+        "limestone": {
+          "$ref": "#/$defs/appearance"
+        },
+        "quicklime": {
+          "$ref": "#/$defs/appearance"
+        },
+        "sulfur_dioxide": {
+          "$ref": "#/$defs/appearance"
+        },
+        "sulfuric_acid": {
+          "$ref": "#/$defs/appearance"
+        },
+        "copper_oxide": {
+          "$ref": "#/$defs/appearance"
+        },
+        "zinc_oxide": {
+          "$ref": "#/$defs/appearance"
+        },
+        "sphalerite": {
+          "$ref": "#/$defs/appearance"
+        },
+        "banded_iron": {
+          "$ref": "#/$defs/appearance"
+        },
+        "brown_iron": {
+          "$ref": "#/$defs/appearance"
+        },
+        "magnetite_ore": {
+          "$ref": "#/$defs/appearance"
+        },
+        "copper_ore": {
+          "$ref": "#/$defs/appearance"
+        },
+        "tin_ore": {
+          "$ref": "#/$defs/appearance"
+        },
+        "titanium_sand": {
+          "$ref": "#/$defs/appearance"
+        },
+        "sphalerite_ore": {
+          "$ref": "#/$defs/appearance"
+        },
+        "limestone_rock": {
+          "$ref": "#/$defs/appearance"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "materialRef": {
+      "type": "string",
+      "enum": [
+        "hydrogen",
+        "helium",
+        "lithium",
+        "beryllium",
+        "boron",
+        "carbon",
+        "nitrogen",
+        "oxygen",
+        "fluorine",
+        "neon",
+        "sodium",
+        "magnesium",
+        "aluminium",
+        "silicon",
+        "phosphorus",
+        "sulfur",
+        "chlorine",
+        "argon",
+        "potassium",
+        "calcium",
+        "scandium",
+        "titanium",
+        "vanadium",
+        "chromium",
+        "manganese",
+        "iron",
+        "cobalt",
+        "nickel",
+        "copper",
+        "zinc",
+        "gallium",
+        "germanium",
+        "arsenic",
+        "selenium",
+        "bromine",
+        "krypton",
+        "rubidium",
+        "strontium",
+        "yttrium",
+        "zirconium",
+        "niobium",
+        "molybdenum",
+        "technetium",
+        "ruthenium",
+        "rhodium",
+        "palladium",
+        "silver",
+        "cadmium",
+        "indium",
+        "tin",
+        "antimony",
+        "tellurium",
+        "iodine",
+        "xenon",
+        "caesium",
+        "barium",
+        "lanthanum",
+        "cerium",
+        "praseodymium",
+        "neodymium",
+        "promethium",
+        "samarium",
+        "europium",
+        "gadolinium",
+        "terbium",
+        "dysprosium",
+        "holmium",
+        "erbium",
+        "thulium",
+        "ytterbium",
+        "lutetium",
+        "hafnium",
+        "tantalum",
+        "tungsten",
+        "rhenium",
+        "osmium",
+        "iridium",
+        "platinum",
+        "gold",
+        "mercury",
+        "thallium",
+        "lead",
+        "bismuth",
+        "polonium",
+        "astatine",
+        "radon",
+        "francium",
+        "radium",
+        "actinium",
+        "thorium",
+        "protactinium",
+        "uranium",
+        "neptunium",
+        "plutonium",
+        "americium",
+        "curium",
+        "berkelium",
+        "californium",
+        "einsteinium",
+        "fermium",
+        "mendelevium",
+        "nobelium",
+        "lawrencium",
+        "rutherfordium",
+        "dubnium",
+        "seaborgium",
+        "bohrium",
+        "hassium",
+        "meitnerium",
+        "darmstadtium",
+        "roentgenium",
+        "copernicium",
+        "nihonium",
+        "flerovium",
+        "moscovium",
+        "livermorium",
+        "tennessine",
+        "oganesson",
+        "bronze",
+        "brass",
+        "pig_iron",
+        "steel",
+        "stainless_steel",
+        "cupronickel",
+        "nichrome",
+        "titanium_alloy",
+        "hematite",
+        "magnetite",
+        "silica",
+        "alumina",
+        "chalcopyrite",
+        "pyrite",
+        "cassiterite",
+        "rutile",
+        "titanium_tetrachloride",
+        "magnesium_chloride",
+        "limestone",
+        "quicklime",
+        "sulfur_dioxide",
+        "sulfuric_acid",
+        "copper_oxide",
+        "zinc_oxide",
+        "sphalerite",
+        "banded_iron",
+        "brown_iron",
+        "magnetite_ore",
+        "copper_ore",
+        "tin_ore",
+        "titanium_sand",
+        "sphalerite_ore",
+        "limestone_rock"
+      ]
+    },
+    "textureSet": {
+      "oneOf": [
+        {
+          "const": "metallic",
+          "description": "Wrought metal. One broad highlight, soft midtone, single shadow — worked and slightly uneven, never mirror-like."
+        },
+        {
+          "const": "crystalline",
+          "description": "Faceted and brittle. Flat value steps with hard edges between facets, no gradients. Silicon, sulfur, quartz."
+        },
+        {
+          "const": "cast",
+          "description": "Poured metal. Broken-up highlight, slightly lumpy silhouette, stippled midtone. Bronze, brass, pig iron."
+        },
+        {
+          "const": "rough",
+          "description": "Rock. No coherent highlight — scattered light and dark pixels, irregular outline. The eye shouldn\u0027t find a light source."
+        },
+        {
+          "const": "shiny",
+          "description": "Polished. Near-white specular band with almost no gradient, plus a bounce highlight on the shadow side."
+        }
+      ]
+    },
+    "habit": {
+      "oneOf": [
+        {
+          "const": "cubic",
+          "description": "Interlocking cubes at varied angles. Pyrite, galena."
+        },
+        {
+          "const": "octahedral",
+          "description": "Eight-sided bipyramids — diamond outline. Magnetite, spinel."
+        },
+        {
+          "const": "prismatic",
+          "description": "Long six-sided columns with pointed terminations. Quartz, apatite."
+        },
+        {
+          "const": "tabular",
+          "description": "Flat plates stacked like pages. Barite, plate hematite."
+        },
+        {
+          "const": "botryoidal",
+          "description": "Rounded bubbly mounds, like a bunch of grapes. Kidney ore, malachite."
+        },
+        {
+          "const": "acicular",
+          "description": "Fine needles radiating from a point. Rutile, goethite."
+        },
+        {
+          "const": "massive",
+          "description": "No visible crystal form — a solid lump. The default when nothing else fits."
+        }
+      ]
+    },
+    "decoration": {
+      "oneOf": [
+        {
+          "const": "rust",
+          "description": "Orange-brown iron corrosion. Blooms and streaks spreading from edges. Keep under ~30% coverage."
+        },
+        {
+          "const": "patina",
+          "description": "Copper verdigris. Creeps in from edges and recesses, thickest where water would sit."
+        },
+        {
+          "const": "tarnish",
+          "description": "Dark silver film. Heaviest in recesses, thin and uneven on raised faces."
+        },
+        {
+          "const": "dull_oxide",
+          "description": "Pale matte haze. No texture — it flattens the highlight rather than adding detail. Low opacity."
+        },
+        {
+          "const": "mill_scale",
+          "description": "Blue-black flaking from hot working. Irregular patches with hard edges."
+        },
+        {
+          "const": "pitted",
+          "description": "Small dark corrosion pits, scattered and varied in size. Sparse."
+        },
+        {
+          "const": "wet",
+          "description": "Specular highlights and a darkened lower edge. Full colour — drawn as-is, not tinted."
+        },
+        {
+          "const": "dusty",
+          "description": "Pale fine coating, settling heaviest in hollows and flat upper surfaces."
+        },
+        {
+          "const": "cracked",
+          "description": "Hairline fractures — thin branching dark lines. Very sparse."
+        },
+        {
+          "const": "efflorescent",
+          "description": "White salt bloom crusting out of the surface in patches."
+        },
+        {
+          "const": "machined",
+          "description": "Fine concentric or linear tool marks. Very low opacity — a texture, not a feature."
+        },
+        {
+          "const": "oiled",
+          "description": "Dark greasy sheen pooling in recesses and around moving parts."
+        },
+        {
+          "const": "worn",
+          "description": "Polished contact areas, slightly darker and smoother than their surroundings. Low opacity."
+        },
+        {
+          "const": "grained",
+          "description": "Faint mottling showing crystal grain structure. Very low opacity."
+        },
+        {
+          "const": "laminated",
+          "description": "Edge banding showing rolled layers. Plate edges only."
+        },
+        {
+          "const": "clumped",
+          "description": "Small aggregated lumps breaking up an otherwise even powder."
+        },
+        {
+          "const": "hygroscopic",
+          "description": "Damp clumping with a slight sheen. Full colour — drawn as-is, not tinted."
+        },
+        {
+          "const": "vitreous",
+          "description": "Glassy sheen with sharp conchoidal highlights. Full colour — drawn as-is, not tinted."
+        },
+        {
+          "const": "sooted",
+          "description": "Matte black carbon deposit, heaviest in hollows."
+        },
+        {
+          "const": "iridescent",
+          "description": "Oil-slick rainbow film. Full colour — drawn as-is, not tinted."
+        },
+        {
+          "const": "frosted",
+          "description": "Pale rime gathering on edges and corners."
+        },
+        {
+          "const": "anodized",
+          "description": "Saturated even colour film. Full colour — drawn as-is, not tinted."
+        }
+      ]
+    },
+    "inclusion": {
+      "type": "object",
+      "properties": {
+        "sprite": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/materialRef"
+        },
+        "families": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "sprite",
+        "source",
+        "families"
+      ],
+      "additionalProperties": false
+    },
+    "appearance": {
+      "type": "object",
+      "properties": {
+        "set": {
+          "$ref": "#/$defs/textureSet"
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "description": "Base colour as #RRGGBB. Tint multiplies, so it can darken the sprite"
+        },
+        "habit": {
+          "$ref": "#/$defs/habit"
+        },
+        "inclusion": {
+          "$ref": "#/$defs/inclusion"
+        },
+        "decorations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/decoration"
+          }
+        },
+        "exclusives": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

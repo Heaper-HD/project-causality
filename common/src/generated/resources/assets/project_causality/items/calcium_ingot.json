@@ -4,8 +4,8 @@
     "model": "project_causality:item/calcium_ingot",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -1644846
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

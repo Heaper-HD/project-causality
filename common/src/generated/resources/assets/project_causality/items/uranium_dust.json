@@ -4,8 +4,8 @@
     "model": "project_causality:item/uranium_dust",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -13438926
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

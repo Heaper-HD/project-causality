@@ -4,8 +4,8 @@
     "model": "project_causality:item/chalcopyrite_dust",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -3562969
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

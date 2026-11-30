@@ -2,6 +2,7 @@ package com.heaper.causality.client;
 
 import com.heaper.causality.ProjectCausality;
 import com.heaper.causality.client.appearance.AppearanceRegistry;
+import com.heaper.causality.core.material.Material;
 import com.heaper.causality.registry.ModBlocks;
 import net.minecraft.client.color.block.BlockTintSource;
 import net.minecraft.client.renderer.block.BlockAndTintGetter;
@@ -15,17 +16,21 @@ import java.util.Map;
 public class ComponentTint implements BlockTintSource {
 
     private static final int UNTINTED = 0xFFFFFF;
-    private static final Map<Block, Integer> COLORS = new IdentityHashMap<>();
+    private static final Map<Block, Material> MATERIALS = new IdentityHashMap<>();
 
     public static void bootstrap() {
-        COLORS.clear();
-        ModBlocks.all().forEach((key, holder) ->
-                COLORS.put(holder.get(), AppearanceRegistry.colorOf(key.material())));
+        MATERIALS.clear();
+        ModBlocks.all().forEach((key, holder) -> MATERIALS.put(holder.get(), key.material()));
+    }
+
+    public static int colorOf(Block block) {
+        Material material = MATERIALS.get(block);
+        return material == null ? UNTINTED : AppearanceRegistry.colorOf(material);
     }
 
     @Override
     public int color(BlockState blockState) {
-        return COLORS.getOrDefault(blockState.getBlock(), UNTINTED);
+        return colorOf(blockState.getBlock());
     }
 
     @Override

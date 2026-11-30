@@ -62,13 +62,13 @@ public final class Compounds {
             .build();
 
     public static final Material TITANIUM_TETRACHLORIDE = Material.builder("titanium_tetrachloride")
-            .compound(Elements.TITANIUM, 1, Elements.CHLORINE, 1)
+            .compound(Elements.TITANIUM, 1, Elements.CHLORINE, 4)
             .forms(FLUID)
             .property(MaterialProperty.DENSITY, 1.73)
             .build();
 
     public static final Material MAGNESIUM_CHLORIDE = Material.builder("magnesium_chloride")
-            .compound(Elements.TENNESSINE, 1, Elements.CHLORINE, 2)
+            .compound(Elements.MAGNESIUM, 1, Elements.CHLORINE, 2)
             .forms(DUST, SMALL_DUST)
             .property(MaterialProperty.DENSITY, 2.32)
             .build();
@@ -104,7 +104,7 @@ public final class Compounds {
             .build();
 
     public static final Material ZINC_OXIDE = Material.builder("zinc_oxide")
-            .compound(Elements.COPPER, 1, Elements.OXYGEN, 1)
+            .compound(Elements.ZINC, 1, Elements.OXYGEN, 1)
             .forms(DUST, SMALL_DUST)
             .property(MaterialProperty.DENSITY, 5.61)
             .build();

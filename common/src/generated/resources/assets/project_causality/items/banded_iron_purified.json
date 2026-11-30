@@ -4,20 +4,20 @@
     "model": "project_causality:item/banded_iron_purified",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -7714248
+        "type": "project_causality:material_tint",
+        "layer": 0
       },
       {
-        "type": "minecraft:constant",
-        "value": -8770008
+        "type": "project_causality:material_tint",
+        "layer": 1
       },
       {
-        "type": "minecraft:constant",
-        "value": -7583199
+        "type": "project_causality:material_tint",
+        "layer": 2
       },
       {
-        "type": "minecraft:constant",
-        "value": -3555410
+        "type": "project_causality:material_tint",
+        "layer": 3
       }
     ]
   }

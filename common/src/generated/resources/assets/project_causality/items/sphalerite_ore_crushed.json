@@ -4,8 +4,8 @@
     "model": "project_causality:item/sphalerite_ore_crushed",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -2833590
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

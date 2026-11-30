@@ -4,16 +4,16 @@
     "model": "project_causality:item/copper_ore_crushed",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -9541046
+        "type": "project_causality:material_tint",
+        "layer": 0
       },
       {
-        "type": "minecraft:constant",
-        "value": -3562969
+        "type": "project_causality:material_tint",
+        "layer": 1
       },
       {
-        "type": "minecraft:constant",
-        "value": -1
+        "type": "project_causality:material_tint",
+        "layer": 2
       }
     ]
   }

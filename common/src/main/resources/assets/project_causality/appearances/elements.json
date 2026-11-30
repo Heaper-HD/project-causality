@@ -1,0 +1,504 @@
+{
+  "$schema": "./appearances.schema.json",
+  "materials": {
+    "hydrogen": {
+      "set": "metallic",
+      "color": "#B4D2E6"
+    },
+    "helium": {
+      "set": "rough",
+      "color": "#F0E6A0"
+    },
+    "lithium": {
+      "set": "metallic",
+      "color": "#D8D8E0"
+    },
+    "beryllium": {
+      "set": "metallic",
+      "color": "#B4C8B4"
+    },
+    "boron": {
+      "set": "crystalline",
+      "color": "#6E5A50"
+    },
+    "carbon": {
+      "set": "rough",
+      "color": "#505050"
+    },
+    "nitrogen": {
+      "set": "rough",
+      "color": "#A0C8E6"
+    },
+    "oxygen": {
+      "set": "rough",
+      "color": "#9FD4E8"
+    },
+    "fluorine": {
+      "set": "rough",
+      "color": "#E0F0A0"
+    },
+    "neon": {
+      "set": "rough",
+      "color": "#FF8C50"
+    },
+    "sodium": {
+      "set": "metallic",
+      "color": "#E6E6DC"
+    },
+    "magnesium": {
+      "set": "metallic",
+      "color": "#C8DCC8"
+    },
+    "aluminium": {
+      "set": "metallic",
+      "color": "#80C8F0",
+      "decorations": [
+        "dull_oxide"
+      ]
+    },
+    "silicon": {
+      "set": "crystalline",
+      "color": "#3C3C50"
+    },
+    "phosphorus": {
+      "set": "rough",
+      "color": "#FFFF00"
+    },
+    "sulfur": {
+      "set": "crystalline",
+      "color": "#C8C800"
+    },
+    "chlorine": {
+      "set": "rough",
+      "color": "#C8E06E"
+    },
+    "argon": {
+      "set": "rough",
+      "color": "#C8A0E6"
+    },
+    "potassium": {
+      "set": "metallic",
+      "color": "#E6DCC8"
+    },
+    "calcium": {
+      "set": "metallic",
+      "color": "#E6E6D2"
+    },
+    "scandium": {
+      "set": "metallic",
+      "color": "#D2D2DC"
+    },
+    "titanium": {
+      "set": "metallic",
+      "color": "#DCA0F0",
+      "decorations": [
+        "dull_oxide"
+      ]
+    },
+    "vanadium": {
+      "set": "metallic",
+      "color": "#B4B4C8"
+    },
+    "chromium": {
+      "set": "shiny",
+      "color": "#FFE6E6"
+    },
+    "manganese": {
+      "set": "metallic",
+      "color": "#B49696"
+    },
+    "iron": {
+      "set": "metallic",
+      "color": "#C8C8C8",
+      "decorations": [
+        "rust"
+      ]
+    },
+    "cobalt": {
+      "set": "metallic",
+      "color": "#5050C8"
+    },
+    "nickel": {
+      "set": "metallic",
+      "color": "#C8C8FA"
+    },
+    "copper": {
+      "set": "metallic",
+      "color": "#E07030",
+      "decorations": [
+        "patina"
+      ]
+    },
+    "zinc": {
+      "set": "metallic",
+      "color": "#C8D8D8",
+      "decorations": [
+        "dull_oxide"
+      ]
+    },
+    "gallium": {
+      "set": "metallic",
+      "color": "#C8C8D2"
+    },
+    "germanium": {
+      "set": "crystalline",
+      "color": "#8C8C96"
+    },
+    "arsenic": {
+      "set": "crystalline",
+      "color": "#9B9B87"
+    },
+    "selenium": {
+      "set": "metallic",
+      "color": "#8C6E50"
+    },
+    "bromine": {
+      "set": "metallic",
+      "color": "#A02800"
+    },
+    "krypton": {
+      "set": "metallic",
+      "color": "#A0E6E6"
+    },
+    "rubidium": {
+      "set": "metallic",
+      "color": "#E6D2C8"
+    },
+    "strontium": {
+      "set": "metallic",
+      "color": "#E6E6C8"
+    },
+    "yttrium": {
+      "set": "metallic",
+      "color": "#D2E6D2"
+    },
+    "zirconium": {
+      "set": "metallic",
+      "color": "#C8D2D2"
+    },
+    "niobium": {
+      "set": "metallic",
+      "color": "#A5A5B4"
+    },
+    "molybdenum": {
+      "set": "metallic",
+      "color": "#9BA5AF"
+    },
+    "technetium": {
+      "set": "metallic",
+      "color": "#A0A0A5"
+    },
+    "ruthenium": {
+      "set": "shiny",
+      "color": "#AAAAB4"
+    },
+    "rhodium": {
+      "set": "shiny",
+      "color": "#C8C8D2"
+    },
+    "palladium": {
+      "set": "shiny",
+      "color": "#C8C8C8"
+    },
+    "silver": {
+      "set": "shiny",
+      "color": "#DCDCF0",
+      "decorations": [
+        "tarnish"
+      ]
+    },
+    "cadmium": {
+      "set": "metallic",
+      "color": "#E6D28C"
+    },
+    "indium": {
+      "set": "metallic",
+      "color": "#C8C8DC"
+    },
+    "tin": {
+      "set": "metallic",
+      "color": "#DCDCDC"
+    },
+    "antimony": {
+      "set": "crystalline",
+      "color": "#B4B4C8"
+    },
+    "tellurium": {
+      "set": "crystalline",
+      "color": "#C8B48C"
+    },
+    "iodine": {
+      "set": "crystalline",
+      "color": "#50327D"
+    },
+    "xenon": {
+      "set": "rough",
+      "color": "#B4C8E6"
+    },
+    "caesium": {
+      "set": "metallic",
+      "color": "#E6C878"
+    },
+    "barium": {
+      "set": "metallic",
+      "color": "#D2E6C8"
+    },
+    "lanthanum": {
+      "set": "metallic",
+      "color": "#D2D2DC"
+    },
+    "cerium": {
+      "set": "metallic",
+      "color": "#D6D6C8"
+    },
+    "praseodymium": {
+      "set": "metallic",
+      "color": "#C8D6C0"
+    },
+    "neodymium": {
+      "set": "metallic",
+      "color": "#C0D2D6"
+    },
+    "promethium": {
+      "set": "metallic",
+      "color": "#C8D2E0"
+    },
+    "samarium": {
+      "set": "metallic",
+      "color": "#D2C8DC"
+    },
+    "europium": {
+      "set": "metallic",
+      "color": "#DCC8D6"
+    },
+    "gadolinium": {
+      "set": "metallic",
+      "color": "#D6D2E6"
+    },
+    "terbium": {
+      "set": "metallic",
+      "color": "#C8DCD2"
+    },
+    "dysprosium": {
+      "set": "metallic",
+      "color": "#D2E0DC"
+    },
+    "holmium": {
+      "set": "metallic",
+      "color": "#DCE0C8"
+    },
+    "erbium": {
+      "set": "metallic",
+      "color": "#E0D2C8"
+    },
+    "thulium": {
+      "set": "metallic",
+      "color": "#C8C8E0"
+    },
+    "ytterbium": {
+      "set": "metallic",
+      "color": "#E0DCD2"
+    },
+    "lutetium": {
+      "set": "metallic",
+      "color": "#D2DCE0"
+    },
+    "hafnium": {
+      "set": "metallic",
+      "color": "#C8C8D2"
+    },
+    "tantalum": {
+      "set": "metallic",
+      "color": "#B4B4C8"
+    },
+    "tungsten": {
+      "set": "metallic",
+      "color": "#323246",
+      "decorations": [
+        "mill_scale"
+      ]
+    },
+    "rhenium": {
+      "set": "metallic",
+      "color": "#B4B4BE"
+    },
+    "osmium": {
+      "set": "shiny",
+      "color": "#7D96C8"
+    },
+    "iridium": {
+      "set": "shiny",
+      "color": "#E6E6F0"
+    },
+    "platinum": {
+      "set": "shiny",
+      "color": "#FFFFC8"
+    },
+    "gold": {
+      "set": "shiny",
+      "color": "#FFE650"
+    },
+    "mercury": {
+      "set": "shiny",
+      "color": "#C8C8D2"
+    },
+    "thallium": {
+      "set": "metallic",
+      "color": "#A5A5A0"
+    },
+    "lead": {
+      "set": "metallic",
+      "color": "#8C6E8C",
+      "decorations": [
+        "dull_oxide"
+      ]
+    },
+    "bismuth": {
+      "set": "shiny",
+      "color": "#C8A0C8",
+      "decorations": [
+        "iridescent"
+      ]
+    },
+    "polonium": {
+      "set": "metallic",
+      "color": "#A5A0A0"
+    },
+    "astatine": {
+      "set": "rough",
+      "color": "#785A50"
+    },
+    "radon": {
+      "set": "rough",
+      "color": "#C8B4E6"
+    },
+    "francium": {
+      "set": "metallic",
+      "color": "#C8B48C"
+    },
+    "radium": {
+      "set": "metallic",
+      "color": "#E6F0DC"
+    },
+    "actinium": {
+      "set": "metallic",
+      "color": "#96C8B4"
+    },
+    "thorium": {
+      "set": "metallic",
+      "color": "#50A050"
+    },
+    "protactinium": {
+      "set": "metallic",
+      "color": "#A0C8A0"
+    },
+    "uranium": {
+      "set": "metallic",
+      "color": "#32F032"
+    },
+    "neptunium": {
+      "set": "metallic",
+      "color": "#5A96AA"
+    },
+    "plutonium": {
+      "set": "metallic",
+      "color": "#8296AA"
+    },
+    "americium": {
+      "set": "metallic",
+      "color": "#AA96C8"
+    },
+    "curium": {
+      "set": "metallic",
+      "color": "#9B8CBE"
+    },
+    "berkelium": {
+      "set": "metallic",
+      "color": "#8C82B4"
+    },
+    "californium": {
+      "set": "metallic",
+      "color": "#A08CAA"
+    },
+    "einsteinium": {
+      "set": "metallic",
+      "color": "#B48CA0"
+    },
+    "fermium": {
+      "set": "metallic",
+      "color": "#A08296"
+    },
+    "mendelevium": {
+      "set": "metallic",
+      "color": "#96788C"
+    },
+    "nobelium": {
+      "set": "metallic",
+      "color": "#8C6E82"
+    },
+    "lawrencium": {
+      "set": "metallic",
+      "color": "#826478"
+    },
+    "rutherfordium": {
+      "set": "metallic",
+      "color": "#8C8C96"
+    },
+    "dubnium": {
+      "set": "metallic",
+      "color": "#87879B"
+    },
+    "seaborgium": {
+      "set": "metallic",
+      "color": "#8282A0"
+    },
+    "bohrium": {
+      "set": "metallic",
+      "color": "#7D7DA5"
+    },
+    "hassium": {
+      "set": "metallic",
+      "color": "#7878AA"
+    },
+    "meitnerium": {
+      "set": "metallic",
+      "color": "#7373AF"
+    },
+    "darmstadtium": {
+      "set": "metallic",
+      "color": "#6E6EB4"
+    },
+    "roentgenium": {
+      "set": "metallic",
+      "color": "#6969B9"
+    },
+    "copernicium": {
+      "set": "metallic",
+      "color": "#6464BE"
+    },
+    "nihonium": {
+      "set": "metallic",
+      "color": "#6E64BE"
+    },
+    "flerovium": {
+      "set": "metallic",
+      "color": "#7864BE"
+    },
+    "moscovium": {
+      "set": "metallic",
+      "color": "#8264BE"
+    },
+    "livermorium": {
+      "set": "metallic",
+      "color": "#8C64BE"
+    },
+    "tennessine": {
+      "set": "rough",
+      "color": "#9664BE"
+    },
+    "oganesson": {
+      "set": "rough",
+      "color": "#A064BE"
+    }
+  }
+}

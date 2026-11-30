@@ -4,8 +4,12 @@
     "model": "project_causality:item/magnesium_chloride_small_dust",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -4671352
+        "type": "project_causality:material_tint",
+        "layer": 0
+      },
+      {
+        "type": "project_causality:material_tint",
+        "layer": 1
       }
     ]
   }

@@ -4,8 +4,8 @@
     "model": "project_causality:item/copper_ore_dust",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -9541046
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

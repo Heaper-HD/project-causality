@@ -1,0 +1,83 @@
+{
+  "$schema": "./appearances.schema.json",
+  "materials": {
+    "hematite": {
+      "set": "rough",
+      "color": "#7A2E28",
+      "habit": "botryoidal"
+    },
+    "magnetite": {
+      "set": "rough",
+      "color": "#33333A",
+      "habit": "octahedral"
+    },
+    "silica": {
+      "set": "crystalline",
+      "color": "#D8D2C4",
+      "habit": "prismatic"
+    },
+    "alumina": {
+      "set": "rough",
+      "color": "#E0DAD0",
+      "habit": "massive"
+    },
+    "chalcopyrite": {
+      "set": "shiny",
+      "color": "#C9A227",
+      "habit": "tabular"
+    },
+    "pyrite": {
+      "set": "crystalline",
+      "color": "#D4C24A",
+      "habit": "cubic"
+    },
+    "cassiterite": {
+      "set": "rough",
+      "color": "#4A3A2E",
+      "habit": "prismatic"
+    },
+    "rutile": {
+      "set": "rough",
+      "color": "#8C3A2A",
+      "habit": "acicular"
+    },
+    "titanium_tetrachloride": {
+      "color": "#E8E4C0"
+    },
+    "magnesium_chloride": {
+      "set": "crystalline",
+      "color": "#E8E8E4",
+      "decorations": ["hygroscopic"]
+    },
+    "limestone": {
+      "set": "rough",
+      "color": "#D8D0BC",
+      "habit": "massive",
+      "decorations": ["dusty"]
+    },
+    "quicklime": {
+      "set": "rough",
+      "color": "#F0EDE4",
+      "decorations": ["hygroscopic"]
+    },
+    "sulfur_dioxide": {
+      "color": "#D8D8A8"
+    },
+    "sulfuric_acid": {
+      "color": "#C8B870"
+    },
+    "copper_oxide": {
+      "set": "rough",
+      "color": "#3A332C"
+    },
+    "zinc_oxide": {
+      "set": "rough",
+      "color": "#F2F2F0"
+    },
+    "sphalerite": {
+      "set": "shiny",
+      "color": "#7A5230",
+      "habit": "cubic"
+    }
+  }
+}

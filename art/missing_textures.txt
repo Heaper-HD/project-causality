@@ -1,0 +1,283 @@
+MISSING TEXTURES
+22 of 88 present, 66 to draw
+
+
+== BASE (23)
+Greyscale unless marked FULL COLOUR. Tint multiplies.
+
+  item/metallic/small_dust.png
+      used by 64 items
+      Wrought metal. One broad highlight, soft midtone, single shadow — worked and slightly uneven, never mirror-like.
+
+  item/metallic/dust.png
+      used by 64 items
+      Wrought metal. One broad highlight, soft midtone, single shadow — worked and slightly uneven, never mirror-like.
+
+  item/metallic/tiny_dust.png
+      used by 30 items
+      Wrought metal. One broad highlight, soft midtone, single shadow — worked and slightly uneven, never mirror-like.
+
+  item/metallic/rod.png
+      used by 30 items
+      Wrought metal. One broad highlight, soft midtone, single shadow — worked and slightly uneven, never mirror-like.
+
+  item/metallic/nugget.png
+      used by 28 items
+      Wrought metal. One broad highlight, soft midtone, single shadow — worked and slightly uneven, never mirror-like.
+
+  item/rough/dust.png
+      used by 20 items
+      Rock. No coherent highlight — scattered light and dark pixels, irregular outline. The eye shouldn't find a light source.
+
+  item/shiny/dust.png
+      used by 13 items
+      Polished. Near-white specular band with almost no gradient, plus a bounce highlight on the shadow side.
+
+  item/shiny/small_dust.png
+      used by 13 items
+      Polished. Near-white specular band with almost no gradient, plus a bounce highlight on the shadow side.
+
+  item/rough/small_dust.png
+      used by 12 items
+      Rock. No coherent highlight — scattered light and dark pixels, irregular outline. The eye shouldn't find a light source.
+
+  item/shiny/tiny_dust.png
+      used by 11 items
+      Polished. Near-white specular band with almost no gradient, plus a bounce highlight on the shadow side.
+
+  item/crystalline/dust.png
+      used by 11 items
+      Faceted and brittle. Flat value steps with hard edges between facets, no gradients. Silicon, sulfur, quartz.
+
+  item/shiny/rod.png
+      used by 11 items
+      Polished. Near-white specular band with almost no gradient, plus a bounce highlight on the shadow side.
+
+  item/shiny/nugget.png
+      used by 10 items
+      Polished. Near-white specular band with almost no gradient, plus a bounce highlight on the shadow side.
+
+  item/rough/crushed.png
+      used by 9 items
+      Rock. No coherent highlight — scattered light and dark pixels, irregular outline. The eye shouldn't find a light source.
+
+  item/rough/ore.png
+      used by 8 items
+      Rock. No coherent highlight — scattered light and dark pixels, irregular outline. The eye shouldn't find a light source.
+
+  item/rough/raw.png
+      used by 8 items
+      Rock. No coherent highlight — scattered light and dark pixels, irregular outline. The eye shouldn't find a light source.
+
+  item/rough/purified.png
+      used by 7 items
+      Rock. No coherent highlight — scattered light and dark pixels, irregular outline. The eye shouldn't find a light source.
+
+  item/crystalline/small_dust.png
+      used by 5 items
+      Faceted and brittle. Flat value steps with hard edges between facets, no gradients. Silicon, sulfur, quartz.
+
+  item/cast/rod.png
+      used by 3 items
+      Poured metal. Broken-up highlight, slightly lumpy silhouette, stippled midtone. Bronze, brass, pig iron.
+
+  item/cast/dust.png
+      used by 3 items
+      Poured metal. Broken-up highlight, slightly lumpy silhouette, stippled midtone. Bronze, brass, pig iron.
+
+  item/cast/tiny_dust.png
+      used by 3 items
+      Poured metal. Broken-up highlight, slightly lumpy silhouette, stippled midtone. Bronze, brass, pig iron.
+
+  item/cast/nugget.png
+      used by 3 items
+      Poured metal. Broken-up highlight, slightly lumpy silhouette, stippled midtone. Bronze, brass, pig iron.
+
+  item/cast/small_dust.png
+      used by 3 items
+      Poured metal. Broken-up highlight, slightly lumpy silhouette, stippled midtone. Bronze, brass, pig iron.
+
+
+== HABIT (6)
+Greyscale unless marked FULL COLOUR. Tint multiplies.
+
+  item/habit/massive/chunk.png
+      used by 2 items
+      No visible crystal form — a solid lump. The default when nothing else fits.
+
+  item/habit/cubic/crystal.png
+      used by 2 items
+      Interlocking cubes at varied angles. Pyrite, galena.
+
+  item/habit/prismatic/crystal.png
+      used by 1 item
+      Long six-sided columns with pointed terminations. Quartz, apatite.
+
+  item/habit/acicular/crystal.png
+      used by 1 item
+      Fine needles radiating from a point. Rutile, goethite.
+
+  item/habit/tabular/crystal.png
+      used by 1 item
+      Flat plates stacked like pages. Barite, plate hematite.
+
+  item/habit/botryoidal/crystal.png
+      used by 1 item
+      Rounded bubbly mounds, like a bunch of grapes. Kidney ore, malachite.
+
+
+== INCLUSION (10)
+Greyscale unless marked FULL COLOUR. Tint multiplies.
+
+  item/inclusion/specks/rough/chunk.png
+      used by 4 items
+      Characteristic inclusion, tinted by one of the material's constituents.
+
+  item/inclusion/specks/rough/grit.png
+      used by 4 items
+      Characteristic inclusion, tinted by one of the material's constituents.
+
+  item/inclusion/flecks/rough/chunk.png
+      used by 2 items
+      Characteristic inclusion, tinted by one of the material's constituents.
+
+  item/inclusion/banding/rough/grit.png
+      used by 2 items
+      Characteristic inclusion, tinted by one of the material's constituents.
+
+  item/inclusion/veins/rough/grit.png
+      used by 2 items
+      Characteristic inclusion, tinted by one of the material's constituents.
+
+  item/inclusion/studs/rough/grit.png
+      used by 2 items
+      Characteristic inclusion, tinted by one of the material's constituents.
+
+  item/inclusion/studs/rough/chunk.png
+      used by 2 items
+      Characteristic inclusion, tinted by one of the material's constituents.
+
+  item/inclusion/veins/rough/chunk.png
+      used by 2 items
+      Characteristic inclusion, tinted by one of the material's constituents.
+
+  item/inclusion/flecks/rough/grit.png
+      used by 2 items
+      Characteristic inclusion, tinted by one of the material's constituents.
+
+  item/inclusion/banding/rough/chunk.png
+      used by 2 items
+      Characteristic inclusion, tinted by one of the material's constituents.
+
+
+== OVERLAY (25)
+Greyscale unless marked FULL COLOUR. Tint multiplies.
+
+  item/overlay/dusty/rough/grit.png
+      used by 9 items
+      Pale fine coating, settling heaviest in hollows and flat upper surfaces.
+
+  item/overlay/dull_oxide/metallic/ingot.png
+      used by 8 items
+      Pale matte haze. No texture — it flattens the highlight rather than adding detail. Low opacity.
+
+  item/overlay/dusty/rough/chunk.png
+      used by 8 items
+      Pale fine coating, settling heaviest in hollows and flat upper surfaces.
+
+  item/overlay/mill_scale/metallic/ingot.png
+      used by 4 items
+      Blue-black flaking from hot working. Irregular patches with hard edges.
+
+  item/overlay/rust/rough/chunk.png
+      used by 4 items
+      Orange-brown iron corrosion. Blooms and streaks spreading from edges. Keep under ~30% coverage.
+
+  item/overlay/rust/rough/grit.png
+      used by 4 items
+      Orange-brown iron corrosion. Blooms and streaks spreading from edges. Keep under ~30% coverage.
+
+  item/overlay/dull_oxide/metallic/plate.png
+      used by 4 items
+      Pale matte haze. No texture — it flattens the highlight rather than adding detail. Low opacity.
+
+  item/overlay/wet/rough/grit.png
+      used by 2 items    FULL COLOUR
+      Specular highlights and a darkened lower edge. Full colour — drawn as-is, not tinted.
+
+  item/overlay/hygroscopic/rough/dust.png
+      used by 2 items    FULL COLOUR
+      Damp clumping with a slight sheen. Full colour — drawn as-is, not tinted.
+
+  item/overlay/patina/cast/ingot.png
+      used by 2 items
+      Copper verdigris. Creeps in from edges and recesses, thickest where water would sit.
+
+  item/overlay/iridescent/shiny/ingot.png
+      used by 2 items    FULL COLOUR
+      Oil-slick rainbow film. Full colour — drawn as-is, not tinted.
+
+  item/overlay/mill_scale/metallic/plate.png
+      used by 2 items
+      Blue-black flaking from hot working. Irregular patches with hard edges.
+
+  item/overlay/tarnish/shiny/ingot.png
+      used by 2 items
+      Dark silver film. Heaviest in recesses, thin and uneven on raised faces.
+
+  item/overlay/tarnish/cast/ingot.png
+      used by 2 items
+      Dark silver film. Heaviest in recesses, thin and uneven on raised faces.
+
+  item/overlay/sooted/cast/ingot.png
+      used by 2 items
+      Matte black carbon deposit, heaviest in hollows.
+
+  item/overlay/hygroscopic/crystalline/dust.png
+      used by 2 items    FULL COLOUR
+      Damp clumping with a slight sheen. Full colour — drawn as-is, not tinted.
+
+  item/overlay/efflorescent/rough/chunk.png
+      used by 2 items
+      White salt bloom crusting out of the surface in patches.
+
+  item/overlay/dusty/massive/chunk.png
+      used by 2 items
+      Pale fine coating, settling heaviest in hollows and flat upper surfaces.
+
+  item/overlay/efflorescent/rough/grit.png
+      used by 2 items
+      White salt bloom crusting out of the surface in patches.
+
+  item/overlay/wet/rough/chunk.png
+      used by 2 items    FULL COLOUR
+      Specular highlights and a darkened lower edge. Full colour — drawn as-is, not tinted.
+
+  item/overlay/patina/cast/plate.png
+      used by 1 item
+      Copper verdigris. Creeps in from edges and recesses, thickest where water would sit.
+
+  item/overlay/tarnish/shiny/plate.png
+      used by 1 item
+      Dark silver film. Heaviest in recesses, thin and uneven on raised faces.
+
+  item/overlay/tarnish/cast/plate.png
+      used by 1 item
+      Dark silver film. Heaviest in recesses, thin and uneven on raised faces.
+
+  item/overlay/rust/metallic/plate.png
+      used by 1 item
+      Orange-brown iron corrosion. Blooms and streaks spreading from edges. Keep under ~30% coverage.
+
+  item/overlay/patina/metallic/plate.png
+      used by 1 item
+      Copper verdigris. Creeps in from edges and recesses, thickest where water would sit.
+
+
+== BLOCK (2)
+
+  block/cast/casing.png
+      used by 4 items
+
+  block/crystalline/casing.png
+      used by 1 item

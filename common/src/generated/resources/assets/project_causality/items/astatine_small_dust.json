@@ -4,8 +4,8 @@
     "model": "project_causality:item/astatine_small_dust",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -8889776
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

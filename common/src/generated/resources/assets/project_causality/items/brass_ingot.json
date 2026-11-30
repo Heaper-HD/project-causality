@@ -4,12 +4,12 @@
     "model": "project_causality:item/brass_ingot",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -2836390
+        "type": "project_causality:material_tint",
+        "layer": 0
       },
       {
-        "type": "minecraft:constant",
-        "value": -12963784
+        "type": "project_causality:material_tint",
+        "layer": 1
       }
     ]
   }

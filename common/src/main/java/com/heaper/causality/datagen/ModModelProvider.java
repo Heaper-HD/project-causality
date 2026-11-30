@@ -1,5 +1,7 @@
 package com.heaper.causality.datagen;
 
+import com.google.gson.JsonElement;
+import com.google.gson.JsonParser;
 import com.heaper.causality.ProjectCausality;
 import com.heaper.causality.block.*;
 import com.heaper.causality.client.appearance.*;
@@ -10,17 +12,15 @@ import com.heaper.causality.registry.ModBlocks;
 import com.heaper.causality.registry.ModItems;
 import com.heaper.causality.registry.ModMultiblocks;
 import com.heaper.causality.registry.ModPorts;
-import net.minecraft.client.color.item.Constant;
+import com.mojang.serialization.JsonOps;
 import net.minecraft.client.color.item.ItemTintSource;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
 import net.minecraft.client.data.models.MultiVariant;
-import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
 import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
 import net.minecraft.client.data.models.blockstates.PropertyDispatch;
 import net.minecraft.client.data.models.model.*;
-import net.minecraft.client.renderer.block.model.BlockModel;
 import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.Identifier;
@@ -28,7 +28,13 @@ import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
 
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.*;
+import java.util.stream.Stream;
 
 public class ModModelProvider extends ModelProvider {
 
@@ -38,11 +44,59 @@ public class ModModelProvider extends ModelProvider {
 
     @Override
     protected void registerModels(BlockModelGenerators blockModels, ItemModelGenerators itemModels) {
+        loadAppearances();
+        TextureReport.generate();
+        AppearanceSchemaGenerator.generate();
         materialItems(itemModels);
         componentBlocks(blockModels);
         controllers(blockModels);
         ports(blockModels);
         fluidPorts(blockModels);
+    }
+
+    private static Path resourceRoot() {
+        Path dir = Path.of("").toAbsolutePath();
+        while (dir != null) {
+            if (Files.exists(dir.resolve("build.gradle")) || Files.exists(dir.resolve("build.gradle.tks")))
+                return dir.resolve("src/main/resources");
+            dir = dir.getParent();
+        }
+        throw new IllegalStateException("could not locate te module root from " + Path.of("").toAbsolutePath());
+    }
+
+    private static void loadAppearances() {
+        Path dir = Path.of(resourceRoot() + "/assets/" + ProjectCausality.MODID + "/appearances");
+
+        Map<com.heaper.causality.core.material.Material, AppearanceEntry> merged = new LinkedHashMap<>();
+        List<Path> files;
+
+        try (Stream<Path> stream = Files.list(dir)) {
+            files = stream.filter(p -> p.getFileName().toString().endsWith(".json"))
+                    .filter(p -> !p.getFileName().toString().endsWith(".schema.json"))
+                    .sorted()
+                    .toList();
+        } catch (IOException e) {
+            throw new IllegalStateException("failed to list " + dir, e);
+        }
+
+        for (Path file : files) {
+            try {
+                JsonElement json = JsonParser.parseReader(Files.newBufferedReader(file));
+                AppearanceFile parsed = AppearanceFile.CODEC.parse(JsonOps.INSTANCE, json).getOrThrow();
+
+                parsed.materials().forEach((material, entry) -> {
+                    if (merged.put(material, entry) != null)
+                        ProjectCausality.LOGGER.warn("duplicate appearance for {} in {}",
+                                material.id(), file.getFileName());
+                });
+            } catch (Exception e) {
+                throw new IllegalStateException("failed to load " + file.getFileName(), e);
+            }
+        }
+
+        if (merged.isEmpty()) throw new IllegalStateException("no appearance files found in " + dir);
+
+        AppearanceRegistry.load(merged);
     }
 
     private void materialItems(ItemModelGenerators itemModels) {
@@ -69,7 +123,7 @@ public class ModModelProvider extends ModelProvider {
 
             ItemTintSource[] tints = new ItemTintSource[layers.size()];
             for (int i = 0; i < layers.size(); i++) {
-                tints[i] = new Constant(layers.get(i).tint().resolve(stack.material()));
+                tints[i] = new MaterialTint(i);
             }
 
             itemModels.itemModelOutput.accept(item, ItemModelUtils.tintedModel(model, tints));
@@ -204,7 +258,7 @@ public class ModModelProvider extends ModelProvider {
                 block, BlockModelGenerators.plainVariant(model)));
 
         blockModels.itemModelOutput.accept(
-                block.asItem(), ItemModelUtils.tintedModel(model, new Constant(color)));
+                block.asItem(), ItemModelUtils.tintedModel(model, new MaterialTint(0)));
     }
 
     private void orientable(BlockModelGenerators blockModels, Block block, String frontPath, String sidePath, boolean horizontalOnly) {

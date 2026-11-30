@@ -4,8 +4,8 @@
     "model": "project_causality:item/palladium_ingot",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -3618616
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

@@ -4,8 +4,8 @@
     "model": "project_causality:item/titanium_small_dust",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -2318096
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

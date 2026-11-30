@@ -1,0 +1,97 @@
+{
+  "$schema": "./appearances.schema.json",
+  "materials": {
+    "banded_iron": {
+      "set": "rough",
+      "color": "#8A4A38",
+      "inclusion": {
+        "sprite": "banding",
+        "source": "hematite",
+        "families": [
+          "grit",
+          "chunk"
+        ]
+      },
+      "decorations": [
+        "rust",
+        "dusty"
+      ]
+    },
+    "brown_iron": {
+      "set": "rough",
+      "color": "#7A5A3A",
+      "inclusion": {
+        "sprite": "specks",
+        "source": "hematite",
+        "families": [
+          "grit",
+          "chunk"
+        ]
+      },
+      "decorations": [
+        "rust",
+        "efflorescent"
+      ]
+    },
+    "magnetite_ore": {
+      "set": "rough",
+      "color": "#4A4A52",
+      "inclusion": {
+        "sprite": "studs",
+        "source": "magnetite",
+        "families": [
+          "grit",
+          "chunk"
+        ]
+      },
+      "decorations": [
+        "dusty"
+      ]
+    },
+    "copper_ore": {
+      "set": "rough",
+      "color": "#6E6A4A",
+      "inclusion": {
+        "sprite": "flecks",
+        "source": "chalcopyrite",
+        "families": [
+          "grit",
+          "chunk"
+        ]
+      },
+      "decorations": [
+        "wet"
+      ]
+    },
+    "tin_ore": {
+      "set": "rough",
+      "color": "#8A8270",
+      "inclusion": {
+        "sprite": "veins",
+        "source": "cassiterite",
+        "families": [
+          "grit",
+          "chunk"
+        ]
+      },
+      "decorations": [
+        "dusty"
+      ]
+    },
+    "titanium_sand": {
+      "set": "rough",
+      "color": "#A89878",
+      "inclusion": {
+        "sprite": "specks",
+        "source": "rutile",
+        "families": [
+          "grit",
+          "chunk"
+        ]
+      },
+      "decorations": [
+        "dusty"
+      ]
+    }
+  }
+}

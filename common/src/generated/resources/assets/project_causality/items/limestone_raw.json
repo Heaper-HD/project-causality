@@ -4,8 +4,12 @@
     "model": "project_causality:item/limestone_raw",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -6174508
+        "type": "project_causality:material_tint",
+        "layer": 0
+      },
+      {
+        "type": "project_causality:material_tint",
+        "layer": 1
       }
     ]
   }

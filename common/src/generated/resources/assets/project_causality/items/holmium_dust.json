@@ -4,8 +4,8 @@
     "model": "project_causality:item/holmium_dust",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -2301752
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

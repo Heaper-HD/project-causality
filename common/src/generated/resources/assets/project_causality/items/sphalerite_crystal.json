@@ -4,8 +4,8 @@
     "model": "project_causality:item/sphalerite_crystal",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -3618004
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

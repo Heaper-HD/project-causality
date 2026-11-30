@@ -30,7 +30,6 @@ public class ProjectCausality {
 
     public ProjectCausality(IEventBus modEventBus, ModContainer modContainer) {
         Materials.init();
-        AppearanceRegistry.bootstrap();
         Multiblocks.init();
 
         ModItems.register(modEventBus);

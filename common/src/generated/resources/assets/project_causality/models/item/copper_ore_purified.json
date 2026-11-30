@@ -2,7 +2,7 @@
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "project_causality:item/rough/purified",
-    "layer1": "project_causality:item/inclusion/flecks/grit",
-    "layer2": "project_causality:item/overlay/wet/grit"
+    "layer1": "project_causality:item/inclusion/flecks/rough/grit",
+    "layer2": "project_causality:item/overlay/wet/rough/grit"
   }
 }

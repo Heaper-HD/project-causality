@@ -283,7 +283,7 @@ class MaterialRegistryTest {
         @DisplayName("require() throws a message naming the material")
         void requireFailsLoudly() {
             IllegalStateException ex = assertThrows(IllegalStateException.class,
-                    () -> Elements.IRON.require(MaterialProperty.MELTING_POINT));
+                    () -> Elements.IRON.require(MaterialProperty.HALF_LIFE));
             assertTrue(ex.getMessage().contains("iron"));
         }
     }

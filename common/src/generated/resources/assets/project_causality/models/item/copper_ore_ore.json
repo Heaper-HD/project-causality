@@ -2,7 +2,7 @@
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "project_causality:item/rough/ore",
-    "layer1": "project_causality:item/inclusion/flecks/chunk",
-    "layer2": "project_causality:item/overlay/wet/chunk"
+    "layer1": "project_causality:item/inclusion/flecks/rough/chunk",
+    "layer2": "project_causality:item/overlay/wet/rough/chunk"
   }
 }

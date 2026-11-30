@@ -4,8 +4,8 @@
     "model": "project_causality:item/sodium_small_dust",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -1644836
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

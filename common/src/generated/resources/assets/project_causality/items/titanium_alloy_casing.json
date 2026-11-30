@@ -4,8 +4,8 @@
     "model": "project_causality:block/titanium_alloy_casing",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -4675392
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }

@@ -4,8 +4,8 @@
     "model": "project_causality:item/stainless_steel_plate",
     "tints": [
       {
-        "type": "minecraft:constant",
-        "value": -3880756
+        "type": "project_causality:material_tint",
+        "layer": 0
       }
     ]
   }
