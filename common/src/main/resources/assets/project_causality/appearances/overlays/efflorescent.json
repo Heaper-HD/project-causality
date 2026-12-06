@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Efflorescent",
+  "tint": { "type": "fixed", "rgb": "#E8E4DC" },
+  "blend": "alpha",
+  "sets": ["project_causality:rough"]
+}

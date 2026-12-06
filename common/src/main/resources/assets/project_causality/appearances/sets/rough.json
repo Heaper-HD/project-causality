@@ -1,0 +1,10 @@
+{
+  "$schema": "./sets.schema.json",
+  "name": "Rough",
+  "forms": [
+    "ore", "raw", "crushed", "purified", "centrifuged",
+    "dust", "small_dust", "tiny_dust",
+    "tailing", "slag"
+  ],
+  "fallback": "project_causality:metallic"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "./materials.schema.json",
+  "materials": {
+    "bronze":          { "set": "project_causality:cast",     "color": "#C08048",
+      "overlays": [{ "id": "project_causality:patina" }] },
+    "brass":           { "set": "project_causality:cast",     "color": "#D4B85A",
+      "overlays": [{ "id": "project_causality:tarnish" }] },
+    "pig_iron":        { "set": "project_causality:cast",     "color": "#6A5A50",
+      "overlays": [{ "id": "project_causality:sooted" }] },
+    "steel":           { "set": "project_causality:metallic", "color": "#8A8A92",
+      "overlays": [{ "id": "project_causality:mill_scale" }] },
+    "stainless_steel": { "set": "project_causality:shiny",    "color": "#C4C8CC" },
+    "cupronickel":     { "set": "project_causality:metallic", "color": "#C8A898" },
+    "nichrome":        { "set": "project_causality:metallic", "color": "#9A9A88" },
+    "titanium_alloy":  { "set": "project_causality:metallic", "color": "#B8A8C0" }
+  }
+}

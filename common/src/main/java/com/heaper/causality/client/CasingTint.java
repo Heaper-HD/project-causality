@@ -31,6 +31,6 @@ public class CasingTint implements BlockTintSource {
             case null, default -> null;
         };
 
-        return material != null ? AppearanceRegistry.colorOf(material) : UNTINTED;
+        return material != null ? AppearanceRegistry.color(material) : UNTINTED;
     }
 }

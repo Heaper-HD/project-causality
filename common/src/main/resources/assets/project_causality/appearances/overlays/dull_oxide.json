@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Dull oxide",
+  "tint": { "type": "fixed", "rgb": "#9A9A94" },
+  "blend": "alpha",
+  "sets": ["project_causality:metallic"]
+}

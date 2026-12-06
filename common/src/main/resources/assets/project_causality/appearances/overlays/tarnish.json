@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Tarnish",
+  "tint": { "type": "fixed", "rgb": "#5A5248" },
+  "blend": "alpha",
+  "sets": ["project_causality:metallic", "project_causality:shiny", "project_causality:cast"]
+}

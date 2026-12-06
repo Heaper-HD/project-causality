@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Mill scale",
+  "tint": { "type": "fixed", "rgb": "#3A3C44" },
+  "blend": "alpha",
+  "sets": ["project_causality:metallic", "project_causality:cast"]
+}

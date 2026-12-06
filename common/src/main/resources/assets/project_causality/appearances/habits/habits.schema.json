@@ -1,0 +1,57 @@
+{
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Causality crystal habit",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name, shown in tooling."
+    },
+    "description": {
+      "type": "string",
+      "description": "Free text for whoever reads this file next."
+    },
+    "forms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "FLUID",
+          "GAS",
+          "TAILING",
+          "SLAG",
+          "ORE",
+          "RAW",
+          "CRUSHED",
+          "PURIFIED",
+          "CENTRIFUGED",
+          "DUST",
+          "SMALL_DUST",
+          "TINY_DUST",
+          "INGOT",
+          "HOT_INGOT",
+          "PLATE",
+          "DOUBLE_PLATE",
+          "FOIL",
+          "ROD",
+          "LONG_ROD",
+          "RING",
+          "SCREW",
+          "BOLT",
+          "GEAR",
+          "NUGGET",
+          "CRYSTAL",
+          "WIRE_FINE"
+        ]
+      },
+      "description": "Forms this habit applies to. Other forms keep the material\u0027s set."
+    }
+  },
+  "required": [
+    "forms"
+  ],
+  "additionalProperties": false
+}

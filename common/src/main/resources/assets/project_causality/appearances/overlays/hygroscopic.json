@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Hygroscopic",
+  "tint": { "type": "fixed", "rgb": "#D8DCE0" },
+  "blend": "alpha",
+  "sets": ["project_causality:rough", "project_causality:crystalline"]
+}

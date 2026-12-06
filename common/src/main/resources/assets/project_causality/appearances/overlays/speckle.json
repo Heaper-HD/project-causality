@@ -1,0 +1,6 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Speckle",
+  "tint": "own",
+  "sets": ["project_causality:crystalline", "project_causality:metallic"]
+}

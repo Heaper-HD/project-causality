@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Dusty",
+  "tint": { "type": "fixed", "rgb": "#C4B89E" },
+  "blend": "alpha",
+  "sets": ["project_causality:rough", "project_causality:crystalline"]
+}

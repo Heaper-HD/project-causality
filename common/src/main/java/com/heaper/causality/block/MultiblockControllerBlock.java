@@ -36,16 +36,13 @@ public class MultiblockControllerBlock extends Block implements EntityBlock {
 
     public static final EnumProperty<MachineState> STATE =
             EnumProperty.create("state", MachineState.class);
-    public static final EnumProperty<TextureSet> APPEARANCE =
-            EnumProperty.create("appearance", TextureSet.class);
 
     public MultiblockControllerBlock(MultiblockDefinition definition, Properties properties) {
         super(properties);
         this.definition = definition;
         registerDefaultState(getStateDefinition().any()
                 .setValue(HorizontalDirectionalBlock.FACING, Direction.NORTH)
-                .setValue(STATE, MachineState.OFF)
-                .setValue(APPEARANCE, TextureSet.METALLIC));
+                .setValue(STATE, MachineState.OFF));
     }
 
     public MultiblockDefinition definition() { return definition; }
@@ -57,7 +54,7 @@ public class MultiblockControllerBlock extends Block implements EntityBlock {
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(HorizontalDirectionalBlock.FACING, STATE, APPEARANCE);
+        builder.add(HorizontalDirectionalBlock.FACING, STATE);
     }
 
     @Override

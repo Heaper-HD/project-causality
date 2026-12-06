@@ -1,12 +1,7 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "project_causality:item/sphalerite_ore_purified",
-    "tints": [
-      {
-        "type": "project_causality:material_tint",
-        "layer": 0
-      }
-    ]
+    "type": "project_causality:material",
+    "form": "purified",
+    "material": "sphalerite_ore"
   }
 }

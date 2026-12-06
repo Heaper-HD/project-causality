@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Specks",
+  "tint": "own",
+  "blend": "alpha",
+  "sets": ["project_causality:rough"]
+}

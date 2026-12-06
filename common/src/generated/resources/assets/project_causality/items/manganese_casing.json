@@ -4,8 +4,7 @@
     "model": "project_causality:block/manganese_casing",
     "tints": [
       {
-        "type": "project_causality:material_tint",
-        "layer": 0
+        "type": "project_causality:component_tint"
       }
     ]
   }

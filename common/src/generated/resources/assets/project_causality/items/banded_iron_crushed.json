@@ -1,24 +1,7 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "project_causality:item/banded_iron_crushed",
-    "tints": [
-      {
-        "type": "project_causality:material_tint",
-        "layer": 0
-      },
-      {
-        "type": "project_causality:material_tint",
-        "layer": 1
-      },
-      {
-        "type": "project_causality:material_tint",
-        "layer": 2
-      },
-      {
-        "type": "project_causality:material_tint",
-        "layer": 3
-      }
-    ]
+    "type": "project_causality:material",
+    "form": "crushed",
+    "material": "banded_iron"
   }
 }

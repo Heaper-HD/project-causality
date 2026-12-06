@@ -1,0 +1,1591 @@
+MISSING TEXTURES
+11 of 407 present, 396 to draw
+
+
+== BASE (55)
+Greyscale unless marked FULL COLOUR. Tint multiplies.
+
+  item/metallic/dust.png
+      used by 81 items
+      Metallic
+
+  item/metallic/small_dust.png
+      used by 81 items
+      Metallic
+
+  item/metallic/tiny_dust.png
+      used by 45 items
+      Metallic
+
+  item/metallic/rod.png
+      used by 34 items
+      Metallic
+
+  item/metallic/nugget.png
+      used by 29 items
+      Metallic
+
+  item/rough/dust.png
+      used by 21 items
+      Rough
+
+  item/rough/small_dust.png
+      used by 13 items
+      Rough
+
+  item/crystalline/dust.png
+      used by 12 items
+      Crystalline
+
+  item/shiny/rod.png
+      used by 12 items
+      Shiny
+
+  item/shiny/nugget.png
+      used by 11 items
+      Shiny
+
+  item/rough/crushed.png
+      used by 10 items
+      Rough
+
+  item/rough/ore.png
+      used by 9 items
+      Rough
+
+  item/rough/raw.png
+      used by 9 items
+      Rough
+
+  item/rough/purified.png
+      used by 8 items
+      Rough
+
+  item/crystalline/small_dust.png
+      used by 6 items
+      Crystalline
+
+  item/cast/nugget.png
+      used by 4 items
+      Cast
+
+  item/cast/double_plate.png
+      used by 1 item
+      Cast
+
+  item/cast/gear.png
+      used by 1 item
+      Cast
+
+  item/cast/hot_ingot.png
+      used by 1 item
+      Cast
+
+  item/crystalline/centrifuged.png
+      used by 1 item
+      Crystalline
+
+  item/crystalline/crushed.png
+      used by 1 item
+      Crystalline
+
+  item/crystalline/crystal.png
+      used by 1 item
+      Crystalline
+
+  item/crystalline/ore.png
+      used by 1 item
+      Crystalline
+
+  item/crystalline/purified.png
+      used by 1 item
+      Crystalline
+
+  item/crystalline/raw.png
+      used by 1 item
+      Crystalline
+
+  item/crystalline/tiny_dust.png
+      used by 1 item
+      Crystalline
+
+  item/metallic/bolt.png
+      used by 1 item
+      Metallic
+
+  item/metallic/centrifuged.png
+      used by 1 item
+      Metallic
+
+  item/metallic/crushed.png
+      used by 1 item
+      Metallic
+
+  item/metallic/double_plate.png
+      used by 1 item
+      Metallic
+
+  item/metallic/foil.png
+      used by 1 item
+      Metallic
+
+  item/metallic/gear.png
+      used by 1 item
+      Metallic
+
+  item/metallic/hot_ingot.png
+      used by 1 item
+      Metallic
+
+  item/metallic/long_rod.png
+      used by 1 item
+      Metallic
+
+  item/metallic/ore.png
+      used by 1 item
+      Metallic
+
+  item/metallic/purified.png
+      used by 1 item
+      Metallic
+
+  item/metallic/raw.png
+      used by 1 item
+      Metallic
+
+  item/metallic/ring.png
+      used by 1 item
+      Metallic
+
+  item/metallic/screw.png
+      used by 1 item
+      Metallic
+
+  item/metallic/slag.png
+      used by 1 item
+      Metallic
+
+  item/metallic/tailing.png
+      used by 1 item
+      Metallic
+
+  item/metallic/wire_fine.png
+      used by 1 item
+      Metallic
+
+  item/rough/centrifuged.png
+      used by 1 item
+      Rough
+
+  item/rough/slag.png
+      used by 1 item
+      Rough
+
+  item/rough/tailing.png
+      used by 1 item
+      Rough
+
+  item/rough/tiny_dust.png
+      used by 1 item
+      Rough
+
+  item/shiny/bolt.png
+      used by 1 item
+      Shiny
+
+  item/shiny/double_plate.png
+      used by 1 item
+      Shiny
+
+  item/shiny/foil.png
+      used by 1 item
+      Shiny
+
+  item/shiny/gear.png
+      used by 1 item
+      Shiny
+
+  item/shiny/hot_ingot.png
+      used by 1 item
+      Shiny
+
+  item/shiny/long_rod.png
+      used by 1 item
+      Shiny
+
+  item/shiny/ring.png
+      used by 1 item
+      Shiny
+
+  item/shiny/screw.png
+      used by 1 item
+      Shiny
+
+  item/shiny/wire_fine.png
+      used by 1 item
+      Shiny
+
+
+== HABIT (20)
+Greyscale unless marked FULL COLOUR. Tint multiplies.
+
+  item/cubic/crystal.png
+      used by 3 items
+      Cubic
+
+  item/acicular/crystal.png
+      used by 2 items
+      Acicular
+
+  item/botryoidal/crystal.png
+      used by 2 items
+      Botryoidal
+
+  item/massive/ore.png
+      used by 2 items
+      Massive
+
+  item/massive/raw.png
+      used by 2 items
+      Massive
+
+  item/prismatic/crystal.png
+      used by 2 items
+      Prismatic
+
+  item/tabular/crystal.png
+      used by 2 items
+      Tabular
+
+  item/acicular/ore.png
+      used by 1 item
+      Acicular
+
+  item/acicular/raw.png
+      used by 1 item
+      Acicular
+
+  item/botryoidal/ore.png
+      used by 1 item
+      Botryoidal
+
+  item/botryoidal/raw.png
+      used by 1 item
+      Botryoidal
+
+  item/cubic/ore.png
+      used by 1 item
+      Cubic
+
+  item/cubic/raw.png
+      used by 1 item
+      Cubic
+
+  item/octahedral/crystal.png
+      used by 1 item
+      Octahedral
+
+  item/octahedral/ore.png
+      used by 1 item
+      Octahedral
+
+  item/octahedral/raw.png
+      used by 1 item
+      Octahedral
+
+  item/prismatic/ore.png
+      used by 1 item
+      Prismatic
+
+  item/prismatic/raw.png
+      used by 1 item
+      Prismatic
+
+  item/tabular/ore.png
+      used by 1 item
+      Tabular
+
+  item/tabular/raw.png
+      used by 1 item
+      Tabular
+
+
+== OVERLAY (311)
+Greyscale unless marked FULL COLOUR. Tint multiplies.
+
+  item/overlay/dusty/rough/crushed.png
+      used by 8 items
+      Dusty
+
+  item/overlay/dusty/rough/dust.png
+      used by 8 items
+      Dusty
+
+  item/overlay/dusty/rough/ore.png
+      used by 7 items
+      Dusty
+
+  item/overlay/dusty/rough/raw.png
+      used by 7 items
+      Dusty
+
+  item/overlay/dusty/rough/purified.png
+      used by 6 items
+      Dusty
+
+  item/overlay/dull_oxide/metallic/dust.png
+      used by 5 items
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/ingot.png
+      used by 5 items
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/nugget.png
+      used by 5 items
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/plate.png
+      used by 5 items
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/rod.png
+      used by 5 items
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/small_dust.png
+      used by 5 items
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/tiny_dust.png
+      used by 5 items
+      Dull oxide
+
+  item/overlay/banding/rough/crushed.png
+      used by 3 items
+      Banding
+
+  item/overlay/banding/rough/dust.png
+      used by 3 items
+      Banding
+
+  item/overlay/banding/rough/ore.png
+      used by 3 items
+      Banding
+
+  item/overlay/banding/rough/raw.png
+      used by 3 items
+      Banding
+
+  item/overlay/flecks/rough/crushed.png
+      used by 3 items
+      Flecks
+
+  item/overlay/flecks/rough/dust.png
+      used by 3 items
+      Flecks
+
+  item/overlay/flecks/rough/ore.png
+      used by 3 items
+      Flecks
+
+  item/overlay/flecks/rough/purified.png
+      used by 3 items
+      Flecks
+
+  item/overlay/flecks/rough/raw.png
+      used by 3 items
+      Flecks
+
+  item/overlay/mill_scale/metallic/dust.png
+      used by 3 items
+      Mill scale
+
+  item/overlay/mill_scale/metallic/ingot.png
+      used by 3 items
+      Mill scale
+
+  item/overlay/mill_scale/metallic/nugget.png
+      used by 3 items
+      Mill scale
+
+  item/overlay/mill_scale/metallic/plate.png
+      used by 3 items
+      Mill scale
+
+  item/overlay/mill_scale/metallic/rod.png
+      used by 3 items
+      Mill scale
+
+  item/overlay/mill_scale/metallic/small_dust.png
+      used by 3 items
+      Mill scale
+
+  item/overlay/mill_scale/metallic/tiny_dust.png
+      used by 3 items
+      Mill scale
+
+  item/overlay/patina/metallic/dust.png
+      used by 3 items
+      Patina
+
+  item/overlay/patina/metallic/rod.png
+      used by 3 items
+      Patina
+
+  item/overlay/patina/metallic/small_dust.png
+      used by 3 items
+      Patina
+
+  item/overlay/patina/metallic/tiny_dust.png
+      used by 3 items
+      Patina
+
+  item/overlay/specks/rough/crushed.png
+      used by 3 items
+      Specks
+
+  item/overlay/specks/rough/dust.png
+      used by 3 items
+      Specks
+
+  item/overlay/specks/rough/ore.png
+      used by 3 items
+      Specks
+
+  item/overlay/specks/rough/purified.png
+      used by 3 items
+      Specks
+
+  item/overlay/specks/rough/raw.png
+      used by 3 items
+      Specks
+
+  item/overlay/tarnish/metallic/dust.png
+      used by 3 items
+      Tarnish
+
+  item/overlay/tarnish/metallic/small_dust.png
+      used by 3 items
+      Tarnish
+
+  item/overlay/tarnish/metallic/tiny_dust.png
+      used by 3 items
+      Tarnish
+
+  item/overlay/banding/rough/purified.png
+      used by 2 items
+      Banding
+
+  item/overlay/dusty/rough/small_dust.png
+      used by 2 items
+      Dusty
+
+  item/overlay/efflorescent/rough/crushed.png
+      used by 2 items
+      Efflorescent
+
+  item/overlay/efflorescent/rough/dust.png
+      used by 2 items
+      Efflorescent
+
+  item/overlay/efflorescent/rough/ore.png
+      used by 2 items
+      Efflorescent
+
+  item/overlay/efflorescent/rough/purified.png
+      used by 2 items
+      Efflorescent
+
+  item/overlay/efflorescent/rough/raw.png
+      used by 2 items
+      Efflorescent
+
+  item/overlay/hygroscopic/crystalline/dust.png
+      used by 2 items
+      Hygroscopic
+
+  item/overlay/hygroscopic/crystalline/small_dust.png
+      used by 2 items
+      Hygroscopic
+
+  item/overlay/hygroscopic/rough/dust.png
+      used by 2 items
+      Hygroscopic
+
+  item/overlay/hygroscopic/rough/small_dust.png
+      used by 2 items
+      Hygroscopic
+
+  item/overlay/iridescent/shiny/ingot.png
+      used by 2 items    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/nugget.png
+      used by 2 items    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/plate.png
+      used by 2 items    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/rod.png
+      used by 2 items    FULL COLOUR
+      Iridescent
+
+  item/overlay/patina/cast/ingot.png
+      used by 2 items
+      Patina
+
+  item/overlay/patina/cast/nugget.png
+      used by 2 items
+      Patina
+
+  item/overlay/patina/cast/plate.png
+      used by 2 items
+      Patina
+
+  item/overlay/patina/metallic/plate.png
+      used by 2 items
+      Patina
+
+  item/overlay/rust/metallic/dust.png
+      used by 2 items
+      Rust
+
+  item/overlay/rust/metallic/plate.png
+      used by 2 items
+      Rust
+
+  item/overlay/rust/metallic/rod.png
+      used by 2 items
+      Rust
+
+  item/overlay/rust/metallic/small_dust.png
+      used by 2 items
+      Rust
+
+  item/overlay/rust/metallic/tiny_dust.png
+      used by 2 items
+      Rust
+
+  item/overlay/sooted/cast/ingot.png
+      used by 2 items
+      Sooted
+
+  item/overlay/sooted/cast/nugget.png
+      used by 2 items
+      Sooted
+
+  item/overlay/sooted/cast/plate.png
+      used by 2 items
+      Sooted
+
+  item/overlay/studs/rough/crushed.png
+      used by 2 items
+      Studs
+
+  item/overlay/studs/rough/dust.png
+      used by 2 items
+      Studs
+
+  item/overlay/studs/rough/ore.png
+      used by 2 items
+      Studs
+
+  item/overlay/studs/rough/purified.png
+      used by 2 items
+      Studs
+
+  item/overlay/studs/rough/raw.png
+      used by 2 items
+      Studs
+
+  item/overlay/tarnish/cast/ingot.png
+      used by 2 items
+      Tarnish
+
+  item/overlay/tarnish/cast/nugget.png
+      used by 2 items
+      Tarnish
+
+  item/overlay/tarnish/cast/plate.png
+      used by 2 items
+      Tarnish
+
+  item/overlay/tarnish/metallic/rod.png
+      used by 2 items
+      Tarnish
+
+  item/overlay/tarnish/shiny/ingot.png
+      used by 2 items
+      Tarnish
+
+  item/overlay/tarnish/shiny/nugget.png
+      used by 2 items
+      Tarnish
+
+  item/overlay/tarnish/shiny/plate.png
+      used by 2 items
+      Tarnish
+
+  item/overlay/tarnish/shiny/rod.png
+      used by 2 items
+      Tarnish
+
+  item/overlay/veins/rough/crushed.png
+      used by 2 items
+      Veins
+
+  item/overlay/veins/rough/dust.png
+      used by 2 items
+      Veins
+
+  item/overlay/veins/rough/ore.png
+      used by 2 items
+      Veins
+
+  item/overlay/veins/rough/purified.png
+      used by 2 items
+      Veins
+
+  item/overlay/veins/rough/raw.png
+      used by 2 items
+      Veins
+
+  item/overlay/wet/rough/crushed.png
+      used by 2 items
+      Wet
+
+  item/overlay/wet/rough/dust.png
+      used by 2 items
+      Wet
+
+  item/overlay/wet/rough/ore.png
+      used by 2 items
+      Wet
+
+  item/overlay/wet/rough/purified.png
+      used by 2 items
+      Wet
+
+  item/overlay/wet/rough/raw.png
+      used by 2 items
+      Wet
+
+  item/overlay/banding/rough/centrifuged.png
+      used by 1 item
+      Banding
+
+  item/overlay/banding/rough/slag.png
+      used by 1 item
+      Banding
+
+  item/overlay/banding/rough/small_dust.png
+      used by 1 item
+      Banding
+
+  item/overlay/banding/rough/tailing.png
+      used by 1 item
+      Banding
+
+  item/overlay/banding/rough/tiny_dust.png
+      used by 1 item
+      Banding
+
+  item/overlay/dull_oxide/metallic/bolt.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/centrifuged.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/crushed.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/double_plate.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/foil.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/gear.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/hot_ingot.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/long_rod.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/ore.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/purified.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/raw.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/ring.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/screw.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/slag.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/tailing.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dull_oxide/metallic/wire_fine.png
+      used by 1 item
+      Dull oxide
+
+  item/overlay/dusty/crystalline/centrifuged.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/crystalline/crushed.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/crystalline/crystal.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/crystalline/dust.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/crystalline/ore.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/crystalline/purified.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/crystalline/raw.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/crystalline/small_dust.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/crystalline/tiny_dust.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/rough/centrifuged.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/rough/slag.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/rough/tailing.png
+      used by 1 item
+      Dusty
+
+  item/overlay/dusty/rough/tiny_dust.png
+      used by 1 item
+      Dusty
+
+  item/overlay/efflorescent/rough/centrifuged.png
+      used by 1 item
+      Efflorescent
+
+  item/overlay/efflorescent/rough/slag.png
+      used by 1 item
+      Efflorescent
+
+  item/overlay/efflorescent/rough/small_dust.png
+      used by 1 item
+      Efflorescent
+
+  item/overlay/efflorescent/rough/tailing.png
+      used by 1 item
+      Efflorescent
+
+  item/overlay/efflorescent/rough/tiny_dust.png
+      used by 1 item
+      Efflorescent
+
+  item/overlay/flecks/rough/centrifuged.png
+      used by 1 item
+      Flecks
+
+  item/overlay/flecks/rough/slag.png
+      used by 1 item
+      Flecks
+
+  item/overlay/flecks/rough/small_dust.png
+      used by 1 item
+      Flecks
+
+  item/overlay/flecks/rough/tailing.png
+      used by 1 item
+      Flecks
+
+  item/overlay/flecks/rough/tiny_dust.png
+      used by 1 item
+      Flecks
+
+  item/overlay/hygroscopic/crystalline/centrifuged.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/crystalline/crushed.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/crystalline/crystal.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/crystalline/ore.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/crystalline/purified.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/crystalline/raw.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/crystalline/tiny_dust.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/rough/centrifuged.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/rough/crushed.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/rough/ore.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/rough/purified.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/rough/raw.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/rough/slag.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/rough/tailing.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/hygroscopic/rough/tiny_dust.png
+      used by 1 item
+      Hygroscopic
+
+  item/overlay/iridescent/shiny/bolt.png
+      used by 1 item    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/double_plate.png
+      used by 1 item    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/foil.png
+      used by 1 item    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/gear.png
+      used by 1 item    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/hot_ingot.png
+      used by 1 item    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/long_rod.png
+      used by 1 item    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/ring.png
+      used by 1 item    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/screw.png
+      used by 1 item    FULL COLOUR
+      Iridescent
+
+  item/overlay/iridescent/shiny/wire_fine.png
+      used by 1 item    FULL COLOUR
+      Iridescent
+
+  item/overlay/mill_scale/cast/double_plate.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/cast/gear.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/cast/hot_ingot.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/cast/ingot.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/cast/nugget.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/cast/plate.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/bolt.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/centrifuged.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/crushed.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/double_plate.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/foil.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/gear.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/hot_ingot.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/long_rod.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/ore.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/purified.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/raw.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/ring.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/screw.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/slag.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/tailing.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/mill_scale/metallic/wire_fine.png
+      used by 1 item
+      Mill scale
+
+  item/overlay/patina/cast/double_plate.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/cast/gear.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/cast/hot_ingot.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/bolt.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/centrifuged.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/crushed.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/double_plate.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/foil.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/gear.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/hot_ingot.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/ingot.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/long_rod.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/nugget.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/ore.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/purified.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/raw.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/ring.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/screw.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/slag.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/tailing.png
+      used by 1 item
+      Patina
+
+  item/overlay/patina/metallic/wire_fine.png
+      used by 1 item
+      Patina
+
+  item/overlay/rust/cast/double_plate.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/cast/gear.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/cast/hot_ingot.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/cast/ingot.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/cast/nugget.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/cast/plate.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/bolt.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/centrifuged.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/crushed.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/double_plate.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/foil.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/gear.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/hot_ingot.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/ingot.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/long_rod.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/nugget.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/ore.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/purified.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/raw.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/ring.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/screw.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/slag.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/tailing.png
+      used by 1 item
+      Rust
+
+  item/overlay/rust/metallic/wire_fine.png
+      used by 1 item
+      Rust
+
+  item/overlay/sooted/cast/double_plate.png
+      used by 1 item
+      Sooted
+
+  item/overlay/sooted/cast/gear.png
+      used by 1 item
+      Sooted
+
+  item/overlay/sooted/cast/hot_ingot.png
+      used by 1 item
+      Sooted
+
+  item/overlay/speckle/crystalline/centrifuged.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/crystalline/crushed.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/crystalline/crystal.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/crystalline/dust.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/crystalline/ore.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/crystalline/purified.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/crystalline/raw.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/crystalline/small_dust.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/crystalline/tiny_dust.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/bolt.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/centrifuged.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/crushed.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/double_plate.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/dust.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/foil.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/gear.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/hot_ingot.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/ingot.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/long_rod.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/nugget.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/ore.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/plate.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/purified.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/raw.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/ring.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/rod.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/screw.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/slag.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/small_dust.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/tailing.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/tiny_dust.png
+      used by 1 item
+      Speckle
+
+  item/overlay/speckle/metallic/wire_fine.png
+      used by 1 item
+      Speckle
+
+  item/overlay/specks/rough/centrifuged.png
+      used by 1 item
+      Specks
+
+  item/overlay/specks/rough/slag.png
+      used by 1 item
+      Specks
+
+  item/overlay/specks/rough/small_dust.png
+      used by 1 item
+      Specks
+
+  item/overlay/specks/rough/tailing.png
+      used by 1 item
+      Specks
+
+  item/overlay/specks/rough/tiny_dust.png
+      used by 1 item
+      Specks
+
+  item/overlay/studs/rough/centrifuged.png
+      used by 1 item
+      Studs
+
+  item/overlay/studs/rough/slag.png
+      used by 1 item
+      Studs
+
+  item/overlay/studs/rough/small_dust.png
+      used by 1 item
+      Studs
+
+  item/overlay/studs/rough/tailing.png
+      used by 1 item
+      Studs
+
+  item/overlay/studs/rough/tiny_dust.png
+      used by 1 item
+      Studs
+
+  item/overlay/tarnish/cast/double_plate.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/cast/gear.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/cast/hot_ingot.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/bolt.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/centrifuged.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/crushed.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/double_plate.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/foil.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/gear.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/hot_ingot.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/ingot.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/long_rod.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/nugget.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/ore.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/plate.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/purified.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/raw.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/ring.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/screw.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/slag.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/tailing.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/metallic/wire_fine.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/shiny/bolt.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/shiny/double_plate.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/shiny/foil.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/shiny/gear.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/shiny/hot_ingot.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/shiny/long_rod.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/shiny/ring.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/shiny/screw.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/tarnish/shiny/wire_fine.png
+      used by 1 item
+      Tarnish
+
+  item/overlay/veins/rough/centrifuged.png
+      used by 1 item
+      Veins
+
+  item/overlay/veins/rough/slag.png
+      used by 1 item
+      Veins
+
+  item/overlay/veins/rough/small_dust.png
+      used by 1 item
+      Veins
+
+  item/overlay/veins/rough/tailing.png
+      used by 1 item
+      Veins
+
+  item/overlay/veins/rough/tiny_dust.png
+      used by 1 item
+      Veins
+
+  item/overlay/wet/rough/centrifuged.png
+      used by 1 item
+      Wet
+
+  item/overlay/wet/rough/slag.png
+      used by 1 item
+      Wet
+
+  item/overlay/wet/rough/small_dust.png
+      used by 1 item
+      Wet
+
+  item/overlay/wet/rough/tailing.png
+      used by 1 item
+      Wet
+
+  item/overlay/wet/rough/tiny_dust.png
+      used by 1 item
+      Wet
+
+
+== BLOCK (10)
+
+  block/port/fluid_huge_input.png
+      used by 5 items    FULL COLOUR
+
+  block/port/fluid_huge_output.png
+      used by 5 items    FULL COLOUR
+
+  block/port/fluid_large_input.png
+      used by 5 items    FULL COLOUR
+
+  block/port/fluid_large_output.png
+      used by 5 items    FULL COLOUR
+
+  block/port/fluid_small_input.png
+      used by 5 items    FULL COLOUR
+
+  block/port/fluid_small_output.png
+      used by 5 items    FULL COLOUR
+
+  block/port/fluid_standard_input.png
+      used by 5 items    FULL COLOUR
+
+  block/port/fluid_standard_output.png
+      used by 5 items    FULL COLOUR
+
+  block/cast/casing.png
+      used by 3 items
+
+  block/casing.png
+      used by 1 item

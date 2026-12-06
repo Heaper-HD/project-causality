@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Iridescent",
+  "tint": "none",
+  "blend": "alpha",
+  "sets": ["project_causality:shiny"]
+}

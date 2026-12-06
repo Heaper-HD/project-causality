@@ -1,0 +1,10 @@
+{
+  "$schema": "./sets.schema.json",
+  "name": "Crystalline",
+  "forms": [
+    "crystal", "ore", "raw",
+    "crushed", "purified", "centrifuged",
+    "dust", "small_dust", "tiny_dust"
+  ],
+  "fallback": "project_causality:rough"
+}

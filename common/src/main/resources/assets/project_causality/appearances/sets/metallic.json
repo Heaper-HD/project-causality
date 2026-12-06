@@ -1,0 +1,12 @@
+{
+  "$schema": "./sets.schema.json",
+  "name": "Metallic",
+  "forms": [
+    "ingot", "hot_ingot", "nugget",
+    "plate", "double_plate", "foil",
+    "rod", "long_rod", "ring", "screw", "bolt", "gear", "wire_fine",
+    "dust", "small_dust", "tiny_dust",
+    "ore", "raw", "crushed", "purified", "centrifuged",
+    "tailing", "slag"
+  ]
+}

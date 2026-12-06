@@ -1,0 +1,246 @@
+{
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Causality overlay",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name, shown in tooling."
+    },
+    "description": {
+      "type": "string",
+      "description": "Free text for whoever reads this file next."
+    },
+    "tint": {
+      "$ref": "#/$defs/layerTint"
+    },
+    "blend": {
+      "type": "string",
+      "enum": [
+        "alpha",
+        "multiply",
+        "screen"
+      ],
+      "description": "How this overlay combines with the layer below."
+    },
+    "sets": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "project_causality:cast",
+          "project_causality:crystalline",
+          "project_causality:metallic",
+          "project_causality:rough",
+          "project_causality:shiny"
+        ]
+      },
+      "description": "Silhouettes this overlay has art for. Materials on other silhouettes skip it."
+    }
+  },
+  "required": [
+    "tint",
+    "sets"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "materialRef": {
+      "type": "string",
+      "enum": [
+        "actinium",
+        "alumina",
+        "aluminium",
+        "americium",
+        "antimony",
+        "argon",
+        "arsenic",
+        "astatine",
+        "banded_iron",
+        "barium",
+        "berkelium",
+        "beryllium",
+        "bismuth",
+        "bohrium",
+        "boron",
+        "brass",
+        "bromine",
+        "bronze",
+        "brown_iron",
+        "cadmium",
+        "caesium",
+        "calcium",
+        "californium",
+        "carbon",
+        "cassiterite",
+        "cerium",
+        "chalcopyrite",
+        "chlorine",
+        "chromium",
+        "cobalt",
+        "copernicium",
+        "copper",
+        "copper_ore",
+        "copper_oxide",
+        "cupronickel",
+        "curium",
+        "darmstadtium",
+        "dubnium",
+        "dysprosium",
+        "einsteinium",
+        "erbium",
+        "europium",
+        "fermium",
+        "flerovium",
+        "fluorine",
+        "francium",
+        "gadolinium",
+        "gallium",
+        "germanium",
+        "gold",
+        "hafnium",
+        "hassium",
+        "helium",
+        "hematite",
+        "holmium",
+        "hydrogen",
+        "indium",
+        "iodine",
+        "iridium",
+        "iron",
+        "krypton",
+        "lanthanum",
+        "lawrencium",
+        "lead",
+        "limestone",
+        "limestone_rock",
+        "lithium",
+        "livermorium",
+        "lutetium",
+        "magnesium",
+        "magnesium_chloride",
+        "magnetite",
+        "magnetite_ore",
+        "manganese",
+        "meitnerium",
+        "mendelevium",
+        "mercury",
+        "molybdenum",
+        "moscovium",
+        "neodymium",
+        "neon",
+        "neptunium",
+        "nichrome",
+        "nickel",
+        "nihonium",
+        "niobium",
+        "nitrogen",
+        "nobelium",
+        "oganesson",
+        "osmium",
+        "oxygen",
+        "palladium",
+        "phosphorus",
+        "pig_iron",
+        "platinum",
+        "plutonium",
+        "polonium",
+        "potassium",
+        "praseodymium",
+        "promethium",
+        "protactinium",
+        "pyrite",
+        "quicklime",
+        "radium",
+        "radon",
+        "rhenium",
+        "rhodium",
+        "roentgenium",
+        "rubidium",
+        "ruthenium",
+        "rutherfordium",
+        "rutile",
+        "samarium",
+        "scandium",
+        "seaborgium",
+        "selenium",
+        "silica",
+        "silicon",
+        "silver",
+        "sodium",
+        "sphalerite",
+        "sphalerite_ore",
+        "stainless_steel",
+        "steel",
+        "strontium",
+        "sulfur",
+        "sulfur_dioxide",
+        "sulfuric_acid",
+        "tantalum",
+        "technetium",
+        "tellurium",
+        "tennessine",
+        "terbium",
+        "thallium",
+        "thorium",
+        "thulium",
+        "tin",
+        "tin_ore",
+        "titanium",
+        "titanium_alloy",
+        "titanium_sand",
+        "titanium_tetrachloride",
+        "tungsten",
+        "uranium",
+        "vanadium",
+        "xenon",
+        "ytterbium",
+        "yttrium",
+        "zinc",
+        "zinc_oxide",
+        "zirconium"
+      ]
+    },
+    "layerTint": {
+      "oneOf": [
+        {
+          "type": "string",
+          "enum": [
+            "own",
+            "none"
+          ],
+          "description": "\"own\" tints with this material\u0027s colour, \"none\" leaves the sprite as drawn."
+        },
+        {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": [
+                "own",
+                "none",
+                "fixed",
+                "from"
+              ]
+            },
+            "rgb": {
+              "type": "string",
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "description": "Used with \"fixed\"."
+            },
+            "source": {
+              "$ref": "#/$defs/materialRef",
+              "description": "Used with \"from\": borrow this material\u0027s colour."
+            }
+          },
+          "required": [
+            "type"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

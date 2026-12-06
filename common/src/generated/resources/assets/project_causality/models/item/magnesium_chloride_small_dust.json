@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "project_causality:item/crystalline/small_dust",
-    "layer1": "project_causality:item/overlay/hygroscopic/crystalline/dust"
-  }
-}

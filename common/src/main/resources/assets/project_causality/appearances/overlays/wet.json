@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Wet",
+  "tint": { "type": "fixed", "rgb": "#3C4650" },
+  "blend": "alpha",
+  "sets": ["project_causality:rough"]
+}

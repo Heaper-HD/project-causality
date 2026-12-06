@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Patina",
+  "tint": { "type": "fixed", "rgb": "#4E9A82" },
+  "blend": "alpha",
+  "sets": ["project_causality:metallic", "project_causality:cast"]
+}

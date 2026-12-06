@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Sooted",
+  "tint": { "type": "fixed", "rgb": "#2A2724" },
+  "blend": "alpha",
+  "sets": ["project_causality:cast"]
+}

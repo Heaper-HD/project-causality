@@ -1,0 +1,6 @@
+{
+  "$schema": "./sets.schema.json",
+  "name": "Cast",
+  "forms": ["ingot", "hot_ingot", "nugget", "plate", "double_plate", "gear"],
+  "fallback": "project_causality:metallic"
+}

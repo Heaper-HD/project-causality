@@ -1,0 +1,7 @@
+{
+  "$schema": "./overlays.schema.json",
+  "name": "Rust",
+  "tint": { "type": "fixed", "rgb": "#8C4A28" },
+  "blend": "alpha",
+  "sets": ["project_causality:metallic", "project_causality:cast"]
+}

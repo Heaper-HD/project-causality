@@ -1,0 +1,71 @@
+{
+  "$schema": "./materials.schema.json",
+  "materials": {
+    "banded_iron": {
+      "set": "project_causality:rough",
+      "color": "#8A4A38",
+      "overlays": [
+        { "id": "project_causality:banding", "tint": { "type": "from", "source": "hematite" } },
+        { "id": "project_causality:rust" },
+        { "id": "project_causality:dusty" }
+      ]
+    },
+    "brown_iron": {
+      "set": "project_causality:rough",
+      "color": "#7A5A3A",
+      "overlays": [
+        { "id": "project_causality:specks", "tint": { "type": "from", "source": "hematite" } },
+        { "id": "project_causality:rust" },
+        { "id": "project_causality:efflorescent" }
+      ]
+    },
+    "magnetite_ore": {
+      "set": "project_causality:rough",
+      "color": "#4A4A52",
+      "overlays": [
+        { "id": "project_causality:studs", "tint": { "type": "from", "source": "magnetite" } },
+        { "id": "project_causality:dusty" }
+      ]
+    },
+    "copper_ore": {
+      "set": "project_causality:rough",
+      "color": "#6E6A4A",
+      "overlays": [
+        { "id": "project_causality:flecks", "tint": { "type": "from", "source": "chalcopyrite" } },
+        { "id": "project_causality:wet" }
+      ]
+    },
+    "tin_ore": {
+      "set": "project_causality:rough",
+      "color": "#8A8270",
+      "overlays": [
+        { "id": "project_causality:veins", "tint": { "type": "from", "source": "cassiterite" } },
+        { "id": "project_causality:dusty" }
+      ]
+    },
+    "titanium_sand": {
+      "set": "project_causality:rough",
+      "color": "#A89878",
+      "overlays": [
+        { "id": "project_causality:specks", "tint": { "type": "from", "source": "rutile" } },
+        { "id": "project_causality:dusty" }
+      ]
+    },
+    "sphalerite_ore": {
+      "set": "project_causality:rough",
+      "color": "#7A6A52",
+      "overlays": [
+        { "id": "project_causality:flecks", "tint": { "type": "from", "source": "sphalerite" } },
+        { "id": "project_causality:dusty" }
+      ]
+    },
+    "limestone_rock": {
+      "set": "project_causality:rough",
+      "color": "#C8C0AC",
+      "overlays": [
+        { "id": "project_causality:banding", "tint": { "type": "from", "source": "limestone" } },
+        { "id": "project_causality:dusty" }
+      ]
+    }
+  }
+}

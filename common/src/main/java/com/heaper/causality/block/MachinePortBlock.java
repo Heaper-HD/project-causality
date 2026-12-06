@@ -32,8 +32,6 @@ import org.jspecify.annotations.Nullable;
 public abstract class MachinePortBlock extends Block implements EntityBlock {
 
     public static final EnumProperty<Direction> FACING = DirectionalBlock.FACING;
-    public static final EnumProperty<TextureSet> APPEARANCE =
-            EnumProperty.create("appearance", TextureSet.class);
 
     private final PortDirection direction;
     private final PortType type;
@@ -43,8 +41,7 @@ public abstract class MachinePortBlock extends Block implements EntityBlock {
         this.direction = direction;
         this.type = type;
         registerDefaultState(getStateDefinition().any()
-                .setValue(FACING, Direction.NORTH)
-                .setValue(APPEARANCE, TextureSet.METALLIC));
+                .setValue(FACING, Direction.NORTH));
     }
 
     public PortDirection direction() { return direction; }
@@ -52,7 +49,7 @@ public abstract class MachinePortBlock extends Block implements EntityBlock {
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
-        builder.add(FACING, APPEARANCE);
+        builder.add(FACING);
     }
 
     @Override

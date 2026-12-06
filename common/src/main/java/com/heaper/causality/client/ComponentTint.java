@@ -25,7 +25,7 @@ public class ComponentTint implements BlockTintSource {
 
     public static int colorOf(Block block) {
         Material material = MATERIALS.get(block);
-        return material == null ? UNTINTED : AppearanceRegistry.colorOf(material);
+        return material == null ? UNTINTED : AppearanceRegistry.color(material);
     }
 
     @Override

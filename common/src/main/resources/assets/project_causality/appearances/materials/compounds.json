@@ -1,0 +1,36 @@
+{
+  "$schema": "./materials.schema.json",
+  "materials": {
+    "hematite":     { "set": "project_causality:rough",       "color": "#7A2E28",
+      "habit": "project_causality:botryoidal" },
+    "magnetite":    { "set": "project_causality:rough",       "color": "#33333A",
+      "habit": "project_causality:octahedral" },
+    "silica":       { "set": "project_causality:crystalline", "color": "#D8D2C4",
+      "habit": "project_causality:prismatic" },
+    "alumina":      { "set": "project_causality:rough",       "color": "#E0DAD0",
+      "habit": "project_causality:massive" },
+    "chalcopyrite": { "set": "project_causality:shiny",       "color": "#C9A227",
+      "habit": "project_causality:tabular" },
+    "pyrite":       { "set": "project_causality:crystalline", "color": "#D4C24A",
+      "habit": "project_causality:cubic" },
+    "cassiterite":  { "set": "project_causality:rough",       "color": "#4A3A2E",
+      "habit": "project_causality:prismatic" },
+    "rutile":       { "set": "project_causality:rough",       "color": "#8C3A2A",
+      "habit": "project_causality:acicular" },
+    "sphalerite":   { "set": "project_causality:shiny",       "color": "#7A5230",
+      "habit": "project_causality:cubic" },
+    "limestone":    { "set": "project_causality:rough",       "color": "#D8D0BC",
+      "habit": "project_causality:massive",
+      "overlays": [{ "id": "project_causality:dusty" }] },
+    "quicklime":    { "set": "project_causality:rough",       "color": "#F0EDE4",
+      "overlays": [{ "id": "project_causality:hygroscopic" }] },
+    "magnesium_chloride": { "set": "project_causality:crystalline", "color": "#E8E8E4",
+      "overlays": [{ "id": "project_causality:hygroscopic" }] },
+    "copper_oxide": { "set": "project_causality:rough",       "color": "#3A332C" },
+    "zinc_oxide":   { "set": "project_causality:rough",       "color": "#F2F2F0" },
+
+    "titanium_tetrachloride": { "set": "project_causality:crystalline", "color": "#E8E4C0" },
+    "sulfur_dioxide":         { "set": "project_causality:crystalline", "color": "#D8D8A8" },
+    "sulfuric_acid":          { "set": "project_causality:crystalline", "color": "#C8B870" }
+  }
+}

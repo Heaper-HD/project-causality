@@ -1,0 +1,68 @@
+{
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project Causality texture set",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "description": "Display name, shown in tooling."
+    },
+    "description": {
+      "type": "string",
+      "description": "Free text for whoever reads this file next."
+    },
+    "forms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "FLUID",
+          "GAS",
+          "TAILING",
+          "SLAG",
+          "ORE",
+          "RAW",
+          "CRUSHED",
+          "PURIFIED",
+          "CENTRIFUGED",
+          "DUST",
+          "SMALL_DUST",
+          "TINY_DUST",
+          "INGOT",
+          "HOT_INGOT",
+          "PLATE",
+          "DOUBLE_PLATE",
+          "FOIL",
+          "ROD",
+          "LONG_ROD",
+          "RING",
+          "SCREW",
+          "BOLT",
+          "GEAR",
+          "NUGGET",
+          "CRYSTAL",
+          "WIRE_FINE"
+        ]
+      },
+      "description": "Forms this set has art for. A form left out falls through to \"fallback\"."
+    },
+    "fallback": {
+      "type": "string",
+      "enum": [
+        "project_causality:cast",
+        "project_causality:crystalline",
+        "project_causality:metallic",
+        "project_causality:rough",
+        "project_causality:shiny"
+      ],
+      "description": "Set to use for forms this one doesn\u0027t cover."
+    }
+  },
+  "required": [
+    "forms"
+  ],
+  "additionalProperties": false
+}

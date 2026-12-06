@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "project_causality:item/rough/crushed",
-    "layer1": "project_causality:item/inclusion/specks/rough/grit",
-    "layer2": "project_causality:item/overlay/dusty/rough/grit"
-  }
-}

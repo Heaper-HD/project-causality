@@ -14,10 +14,8 @@ import java.util.function.Function;
 
 public sealed interface LayerTint {
 
-    int UNTINTED = 0xFFFFFF;
-
-    LayerTint OWN = new Own();
-    LayerTint NONE = new None();
+    LayerTint OWN = Own.INSTANCE;
+    LayerTint NONE = None.INSTANCE;
 
     Codec<LayerTint> STRING_FORM = Codec.STRING.comapFlatMap(
             s -> switch (s.toLowerCase(Locale.ROOT)) {
@@ -32,10 +30,8 @@ public sealed interface LayerTint {
     Codec<LayerTint> CODEC = Codec.either(STRING_FORM, OBJECT_FORM)
             .xmap(e -> e.map(Function.identity(), Function.identity()),
                     t -> (t instanceof Own || t instanceof None)
-                            ? Either.left(t)
-                            : Either.right(t));
-
-    int resolve(Material owner);
+                            ? Either.<LayerTint, LayerTint>left(t)
+                            : Either.<LayerTint, LayerTint>right(t));
 
     Type type();
 
@@ -66,12 +62,8 @@ public sealed interface LayerTint {
     }
 
     record Own() implements LayerTint {
-        public static final MapCodec<Own> CODEC = MapCodec.unit(Own::new);
-
-        @Override
-        public int resolve(Material owner) {
-            return AppearanceRegistry.colorOf(owner);
-        }
+        public static final Own INSTANCE = new Own();
+        public static final MapCodec<Own> CODEC = MapCodec.unit(INSTANCE);
 
         @Override
         public Type type() {
@@ -85,11 +77,6 @@ public sealed interface LayerTint {
         ).apply(i, Fixed::new));
 
         @Override
-        public int resolve(Material owner) {
-            return rgb;
-        }
-
-        @Override
         public Type type() {
             return Type.FIXED;
         }
@@ -101,23 +88,14 @@ public sealed interface LayerTint {
         ).apply(i, From::new));
 
         @Override
-        public int resolve(Material owner) {
-            return AppearanceRegistry.colorOf(source);
-        }
-
-        @Override
         public Type type() {
             return Type.FROM;
         }
     }
 
     record None() implements LayerTint {
-        public static final MapCodec<None> CODEC = MapCodec.unit(None::new);
-
-        @Override
-        public int resolve(Material owner) {
-            return UNTINTED;
-        }
+        public static final None INSTANCE = new None();
+        public static final MapCodec<None> CODEC = MapCodec.unit(INSTANCE);
 
         @Override
         public Type type() {

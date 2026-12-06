@@ -1,16 +1,7 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "project_causality:item/silver_nugget",
-    "tints": [
-      {
-        "type": "project_causality:material_tint",
-        "layer": 0
-      },
-      {
-        "type": "project_causality:material_tint",
-        "layer": 1
-      }
-    ]
+    "type": "project_causality:material",
+    "form": "nugget",
+    "material": "silver"
   }
 }

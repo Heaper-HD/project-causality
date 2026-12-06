@@ -1,12 +1,7 @@
 package com.heaper.causality.block.entity;
 
-import com.heaper.causality.ProjectCausality;
-import com.heaper.causality.block.MachinePortBlock;
 import com.heaper.causality.block.MachineState;
 import com.heaper.causality.block.MultiblockControllerBlock;
-import com.heaper.causality.client.appearance.Appearance;
-import com.heaper.causality.client.appearance.AppearanceRegistry;
-import com.heaper.causality.client.appearance.TextureSet;
 import com.heaper.causality.core.material.Material;
 import com.heaper.causality.core.material.MaterialRegistry;
 import com.heaper.causality.core.recipe.MachineRecipe;
@@ -18,7 +13,6 @@ import com.heaper.causality.multiblock.MultiblockDefinition;
 import com.heaper.causality.multiblock.SpecCalculator;
 import com.heaper.causality.multiblock.StructureIndex;
 import com.heaper.causality.port.ItemPort;
-import com.heaper.causality.port.MachinePort;
 import com.heaper.causality.recipe.MachineProcessor;
 import com.heaper.causality.registry.ModBlockEntities;
 import net.minecraft.core.BlockPos;
@@ -122,14 +116,8 @@ public class MultiblockControllerBE extends BlockEntity {
     private void updateBlockState(@Nullable Material casing, MachineState machineState) {
         if (level == null) return;
 
-        TextureSet set = casing == null
-                ? TextureSet.METALLIC
-                : AppearanceRegistry.get(casing).set();
-
         BlockState current = getBlockState();
-        BlockState target = current
-                .setValue(MultiblockControllerBlock.APPEARANCE, set)
-                .setValue(MultiblockControllerBlock.STATE, machineState);
+        BlockState target = current.setValue(MultiblockControllerBlock.STATE, machineState);
 
         if (current == target) return;
         level.setBlock(worldPosition, target, Block.UPDATE_CLIENTS);
@@ -145,17 +133,6 @@ public class MultiblockControllerBE extends BlockEntity {
     }
 
     private void claim(BlockPos pos, @Nullable BlockPos owner, @Nullable Material casing) {
-        TextureSet set = casing == null
-                ? TextureSet.METALLIC
-                : AppearanceRegistry.get(casing).set();
-
-        BlockState state = level.getBlockState(pos);
-        if (state.hasProperty(MachinePortBlock.APPEARANCE)
-        && state.getValue(MachinePortBlock.APPEARANCE) != set) {
-            level.setBlock(pos, state.setValue(MachinePortBlock.APPEARANCE, set),
-                    Block.UPDATE_CLIENTS);
-        }
-
         if (!(level.getBlockEntity(pos) instanceof MachinePortBE port)) return;
         port.setControllerPos(owner);
         port.setFormedMaterial(owner == null ? null : casing);
