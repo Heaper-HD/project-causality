@@ -18,9 +18,9 @@ public final class AppearanceRegistry {
     private static final Map<Identifier, Habit> HABITS = new HashMap<>();
     private static final Map<Identifier, Overlay> OVERLAYS = new HashMap<>();
     private static final Map<Material, Appearance> ENTRIES = new HashMap<>();
-    private static final Map<Material, BakedAppearance> BAKED = new HashMap<>();
 
-    private static boolean loaded = false;
+    private static volatile boolean loaded = false;
+    private static volatile Map<Material, BakedAppearance> bakedAppearances = Map.of();
 
     private AppearanceRegistry() {}
 
@@ -30,8 +30,8 @@ public final class AppearanceRegistry {
 
     public static BakedAppearance baked(Material material) {
         if (!loaded) ensureLoaded();
-        BakedAppearance baked = BAKED.get(material);
-        return baked == null ? BakedAppearance.MISSING : baked;
+        BakedAppearance result = bakedAppearances.get(material);
+        return result == null ? BakedAppearance.MISSING : result;
     }
 
     private static synchronized void ensureLoaded() {
@@ -60,6 +60,7 @@ public final class AppearanceRegistry {
     }
 
     public static Appearance appearance(Material material) {
+        ensureLoaded();
         return ENTRIES.get(material);
     }
 
@@ -71,12 +72,23 @@ public final class AppearanceRegistry {
     public static Habit habit(Identifier id) { return HABITS.get(id); }
     public static Overlay overlay(Identifier id) { return OVERLAYS.get(id); }
 
-    public static Map<Identifier, TextureSet> allSets() { return Collections.unmodifiableMap(SETS); }
-    public static Map<Identifier, Habit> allHabits() { return Collections.unmodifiableMap(HABITS); }
-    public static Map<Identifier, Overlay> allOverlays() { return Collections.unmodifiableMap(OVERLAYS); }
+    public static Map<Identifier, TextureSet> allSets() {
+        ensureLoaded();
+        return Collections.unmodifiableMap(SETS);
+    }
+
+    public static Map<Identifier, Habit> allHabits() {
+        ensureLoaded();
+        return Collections.unmodifiableMap(HABITS);
+    }
+
+    public static Map<Identifier, Overlay> allOverlays() {
+        ensureLoaded();
+        return Collections.unmodifiableMap(OVERLAYS);
+    }
 
     public static List<Material> bake() {
-        BAKED.clear();
+        Map<Material, BakedAppearance> out = new HashMap<>();
         Map<Material, Integer> memo = new HashMap<>();
         List<Material> undeclared = new ArrayList<>();
 
@@ -85,11 +97,11 @@ public final class AppearanceRegistry {
 
             if (entry == null) {
                 undeclared.add(material);
-                BAKED.put(material, BakedAppearance.colorOnly(resolveColor(material, memo)));
+                out.put(material, BakedAppearance.colorOnly(resolveColor(material, memo)));
                 continue;
             }
 
-            BAKED.put(material, bake(material, entry, memo));
+            out.put(material, bake(material, entry, memo));
         }
 
         if (!undeclared.isEmpty())
@@ -97,6 +109,7 @@ public final class AppearanceRegistry {
 
         LOGGER.info("baking appearances: {} sets, {} entries", SETS.size(), ENTRIES.size());
 
+        bakedAppearances = Map.copyOf(out);
         loaded = true;
         return undeclared;
     }

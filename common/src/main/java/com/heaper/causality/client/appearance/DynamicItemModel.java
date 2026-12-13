@@ -1,7 +1,6 @@
 package com.heaper.causality.client.appearance;
 
 import com.google.common.base.Suppliers;
-import com.heaper.causality.ProjectCausality;
 import com.heaper.causality.core.material.Material;
 import com.heaper.causality.core.material.MaterialCodecs;
 import com.heaper.causality.core.material.MaterialForm;
@@ -17,20 +16,17 @@ import net.minecraft.client.renderer.item.ItemStackRenderState;
 import net.minecraft.client.resources.model.ModelBaker;
 import net.minecraft.client.resources.model.ModelDebugName;
 import net.minecraft.client.resources.model.cuboid.ItemModelGenerator;
-import net.minecraft.client.resources.model.cuboid.ItemTransform;
 import net.minecraft.client.resources.model.cuboid.ItemTransforms;
 import net.minecraft.client.resources.model.geometry.BakedQuad;
 import net.minecraft.client.resources.model.geometry.QuadCollection;
-import net.minecraft.client.resources.model.sprite.MaterialBaker;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.ItemOwner;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 import org.joml.Matrix4fc;
 import org.joml.Vector3fc;
+import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
 import java.util.List;
 import java.util.function.Supplier;
@@ -55,7 +51,7 @@ public final class DynamicItemModel implements ItemModel {
     }
 
     @Override
-    public void update(ItemStackRenderState itemStackRenderState, ItemStack itemStack, ItemModelResolver itemModelResolver, ItemDisplayContext itemDisplayContext, @Nullable ClientLevel clientLevel, @Nullable ItemOwner itemOwner, int i) {
+    public void update(ItemStackRenderState itemStackRenderState, @NonNull ItemStack itemStack, @NonNull ItemModelResolver itemModelResolver, @NonNull ItemDisplayContext itemDisplayContext, @Nullable ClientLevel clientLevel, @Nullable ItemOwner itemOwner, int i) {
         itemStackRenderState.appendModelIdentityElement(this);
         ItemStackRenderState.LayerRenderState layer = itemStackRenderState.newLayer();
 
@@ -76,7 +72,7 @@ public final class DynamicItemModel implements ItemModel {
         ).apply(i, Unbaked::new));
 
         @Override
-        public MapCodec<? extends ItemModel.Unbaked> type() {
+        public @NonNull MapCodec<? extends ItemModel.Unbaked> type() {
             return CODEC;
         }
 
@@ -86,7 +82,7 @@ public final class DynamicItemModel implements ItemModel {
         }
 
         @Override
-        public ItemModel bake(BakingContext bakingContext, Matrix4fc matrix4fc) {
+        public @NonNull ItemModel bake(@NonNull BakingContext bakingContext, @NonNull Matrix4fc matrix4fc) {
             ResolvedLayer[] layers = AppearanceRegistry.baked(material).layers(form);
             if (layers.length == 0) return bakingContext.missingItemModel(matrix4fc);
 

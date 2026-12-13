@@ -1,49 +1,76 @@
 {
   "variants": {
     "facing=east,state=idle": {
-      "model": "project_causality:block/crusher_controller_idle",
-      "y": 90
+      "type": "project_causality:machine_face",
+      "facing": "east",
+      "front": "project_causality:block/controller/crusher_idle",
+      "template": "project_causality:block/crusher_controller_idle"
     },
     "facing=east,state=off": {
-      "model": "project_causality:block/crusher_controller_off",
-      "y": 90
+      "type": "project_causality:machine_face",
+      "facing": "east",
+      "front": "project_causality:block/controller/crusher_off",
+      "template": "project_causality:block/crusher_controller_off"
     },
     "facing=east,state=running": {
-      "model": "project_causality:block/crusher_controller_running",
-      "y": 90
+      "type": "project_causality:machine_face",
+      "facing": "east",
+      "front": "project_causality:block/controller/crusher_running",
+      "template": "project_causality:block/crusher_controller_running"
     },
     "facing=north,state=idle": {
-      "model": "project_causality:block/crusher_controller_idle"
+      "type": "project_causality:machine_face",
+      "facing": "north",
+      "front": "project_causality:block/controller/crusher_idle",
+      "template": "project_causality:block/crusher_controller_idle"
     },
     "facing=north,state=off": {
-      "model": "project_causality:block/crusher_controller_off"
+      "type": "project_causality:machine_face",
+      "facing": "north",
+      "front": "project_causality:block/controller/crusher_off",
+      "template": "project_causality:block/crusher_controller_off"
     },
     "facing=north,state=running": {
-      "model": "project_causality:block/crusher_controller_running"
+      "type": "project_causality:machine_face",
+      "facing": "north",
+      "front": "project_causality:block/controller/crusher_running",
+      "template": "project_causality:block/crusher_controller_running"
     },
     "facing=south,state=idle": {
-      "model": "project_causality:block/crusher_controller_idle",
-      "y": 180
+      "type": "project_causality:machine_face",
+      "facing": "south",
+      "front": "project_causality:block/controller/crusher_idle",
+      "template": "project_causality:block/crusher_controller_idle"
     },
     "facing=south,state=off": {
-      "model": "project_causality:block/crusher_controller_off",
-      "y": 180
+      "type": "project_causality:machine_face",
+      "facing": "south",
+      "front": "project_causality:block/controller/crusher_off",
+      "template": "project_causality:block/crusher_controller_off"
     },
     "facing=south,state=running": {
-      "model": "project_causality:block/crusher_controller_running",
-      "y": 180
+      "type": "project_causality:machine_face",
+      "facing": "south",
+      "front": "project_causality:block/controller/crusher_running",
+      "template": "project_causality:block/crusher_controller_running"
     },
     "facing=west,state=idle": {
-      "model": "project_causality:block/crusher_controller_idle",
-      "y": 270
+      "type": "project_causality:machine_face",
+      "facing": "west",
+      "front": "project_causality:block/controller/crusher_idle",
+      "template": "project_causality:block/crusher_controller_idle"
     },
     "facing=west,state=off": {
-      "model": "project_causality:block/crusher_controller_off",
-      "y": 270
+      "type": "project_causality:machine_face",
+      "facing": "west",
+      "front": "project_causality:block/controller/crusher_off",
+      "template": "project_causality:block/crusher_controller_off"
     },
     "facing=west,state=running": {
-      "model": "project_causality:block/crusher_controller_running",
-      "y": 270
+      "type": "project_causality:machine_face",
+      "facing": "west",
+      "front": "project_causality:block/controller/crusher_running",
+      "template": "project_causality:block/crusher_controller_running"
     }
   }
 }

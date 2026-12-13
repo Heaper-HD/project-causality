@@ -100,14 +100,13 @@ public final class ModPorts {
         return Optional.ofNullable(ITEM_PORTS.get(new ItemKey(d, s)));
     }
 
-    public static Map<ItemKey, DeferredBlock<ItemPortBlock>> all() {
+    public static Map<ItemKey, DeferredBlock<ItemPortBlock>> allItem() {
         return Collections.unmodifiableMap(ITEM_PORTS);
     }
 
     public static Map<FluidKey, DeferredBlock<FluidPortBlock>> allFluid() {
         return Collections.unmodifiableMap(FLUID_PORTS);
     }
-
 
     public static Map<ItemKey, DeferredItem<BlockItem>> allItems() {
         return Collections.unmodifiableMap(ITEM_PORT_ITEMS);

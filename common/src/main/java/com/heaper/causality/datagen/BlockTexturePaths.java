@@ -19,12 +19,16 @@ public final class BlockTexturePaths {
         return id("block/casing");
     }
 
-    public static Identifier port(PortSize tier, PortDirection direction) {
-        return id("block/port/fluid_" + tier.prefix() + "_" + direction.name().toLowerCase(Locale.ROOT));
+    public static Identifier unformedBase() {
+        return id("block/machine/unformed");
+    }
+
+    public static Identifier itemPort(PortSize tier, PortDirection direction) {
+        return id("block/port/item/" + tier.prefix() + "_" + dir(direction));
     }
 
     public static Identifier fluidPort(FluidTier tier, PortDirection direction) {
-        return id("block/port/fluid_" + tier.prefix() + "_" + direction.name().toLowerCase(Locale.ROOT));
+        return id("block/port/fluid/" + tier.prefix() + "_" + dir(direction));
     }
 
     public static Identifier controllerFace(MultiblockDefinition definition, MachineState state) {
@@ -38,5 +42,9 @@ public final class BlockTexturePaths {
 
     private static Identifier id(String path) {
         return Identifier.fromNamespaceAndPath(ProjectCausality.MODID, path);
+    }
+
+    private static String dir(PortDirection direction) {
+        return direction.name().toLowerCase(Locale.ROOT);
     }
 }

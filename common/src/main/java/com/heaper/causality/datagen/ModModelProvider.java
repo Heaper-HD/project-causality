@@ -14,19 +14,26 @@ import com.heaper.causality.registry.ModMultiblocks;
 import com.heaper.causality.registry.ModPorts;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.JsonOps;
-import net.minecraft.client.color.item.ItemTintSource;
 import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.ModelProvider;
 import net.minecraft.client.data.models.MultiVariant;
+import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
 import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
 import net.minecraft.client.data.models.blockstates.PropertyDispatch;
 import net.minecraft.client.data.models.model.*;
+import net.minecraft.client.renderer.block.dispatch.BlockModelRotation;
 import net.minecraft.client.resources.model.sprite.Material;
+import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.HorizontalDirectionalBlock;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
+import net.minecraft.world.level.block.state.properties.Property;
+import net.neoforged.neoforge.client.model.block.CustomUnbakedBlockStateModel;
+import net.neoforged.neoforge.client.model.generators.blockstate.CustomBlockStateModelBuilder;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredItem;
 
@@ -35,7 +42,6 @@ import java.io.Reader;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.*;
-import java.util.function.Function;
 import java.util.stream.Stream;
 
 public class ModModelProvider extends ModelProvider {
@@ -52,7 +58,7 @@ public class ModModelProvider extends ModelProvider {
         materialItems(itemModels);
         componentBlocks(blockModels);
         controllers(blockModels);
-        ports(blockModels);
+        itemPorts(blockModels);
         fluidPorts(blockModels);
     }
 
@@ -103,18 +109,6 @@ public class ModModelProvider extends ModelProvider {
         return out;
     }
 
-    private static Path resourceRoot() {
-        Path dir = Path.of("").toAbsolutePath();
-        while (dir != null) {
-            boolean build = Files.exists(dir.resolve("build.gradle"))
-                    || Files.exists(dir.resolve("build.gradle.kts"));
-            if (build && Files.isDirectory(dir.resolve("src/main/resources")))
-                return dir.resolve("src/main/resources");
-            dir = dir.getParent();
-        }
-        throw new IllegalStateException("could not locate te module root from " + Path.of("").toAbsolutePath());
-    }
-
     private void materialItems(ItemModelGenerators itemModels) {
         for (Map.Entry<MaterialStack, DeferredItem<MaterialItem>> entry : ModItems.all().entrySet()) {
             MaterialStack stack = entry.getKey();
@@ -140,26 +134,31 @@ public class ModModelProvider extends ModelProvider {
     private Identifier machineFace(BlockModelGenerators blockModels, Block block,
                                    Identifier front, String suffix) {
         TextureMapping mapping = new TextureMapping()
-                .put(ModModelTemplates.CASING, new Material(BlockTexturePaths.casing()))
+                .put(ModModelTemplates.CASING, new Material(BlockTexturePaths.unformedBase()))
                 .put(ModModelTemplates.FRONT, new Material(front));
 
         return ModModelTemplates.MACHINE_FACE.createWithSuffix(
                 block, suffix, mapping, blockModels.modelOutput);
     }
 
-    private void ports(BlockModelGenerators blockModels) {
-        for (Map.Entry<ModPorts.ItemKey, DeferredBlock<ItemPortBlock>> entry : ModPorts.all().entrySet()) {
+    private void itemPorts(BlockModelGenerators blockModels) {
+        for (Map.Entry<ModPorts.ItemKey, DeferredBlock<ItemPortBlock>> entry : ModPorts.allItem().entrySet()) {
             ModPorts.ItemKey key = entry.getKey();
             Block block = entry.getValue().get();
+            Identifier front = BlockTexturePaths.itemPort(key.size(), key.direction());
+            Identifier template = machineFace(blockModels, block, front, "");
 
-            Identifier model = machineFace(blockModels, block,
-                    BlockTexturePaths.port(key.size(), key.direction()), "");
+            PropertyDispatch.C1<MultiVariant, Direction> dispatch = PropertyDispatch.initial(BlockStateProperties.FACING);
+            for (Direction facing : Direction.values()) {
+                dispatch = dispatch.select(facing,
+                        MultiVariant.of(new CustomBlockStateModelBuilder.Simple(
+                                new DynamicBlockModel.Unbaked(template, front, facing))));
+            }
 
             blockModels.blockStateOutput.accept(
-                    MultiVariantGenerator.dispatch(block, BlockModelGenerators.plainVariant(model))
-                            .with(BlockModelGenerators.ROTATION_FACING));
+                    MultiVariantGenerator.dispatch(block).with(dispatch));
 
-            blockModels.registerSimpleItemModel(block, model);
+            blockModels.registerSimpleItemModel(block, template);
         }
     }
 
@@ -167,15 +166,20 @@ public class ModModelProvider extends ModelProvider {
         for (Map.Entry<ModPorts.FluidKey, DeferredBlock<FluidPortBlock>> entry : ModPorts.allFluid().entrySet()) {
             ModPorts.FluidKey key = entry.getKey();
             Block block = entry.getValue().get();
+            Identifier front = BlockTexturePaths.fluidPort(key.spec().tier(), key.direction());
+            Identifier template = machineFace(blockModels, block, front, "");
 
-            Identifier model = machineFace(blockModels, block,
-                    BlockTexturePaths.fluidPort(key.spec().tier(), key.direction()), "");
+            PropertyDispatch.C1<MultiVariant, Direction> dispatch = PropertyDispatch.initial(BlockStateProperties.FACING);
+            for (Direction facing : Direction.values()) {
+                dispatch = dispatch.select(facing,
+                        MultiVariant.of(new CustomBlockStateModelBuilder.Simple(
+                                new DynamicBlockModel.Unbaked(template, front, facing))));
+            }
 
             blockModels.blockStateOutput.accept(
-                    MultiVariantGenerator.dispatch(block, BlockModelGenerators.plainVariant(model))
-                            .with(BlockModelGenerators.ROTATION_FACING));
+                    MultiVariantGenerator.dispatch(block).with(dispatch));
 
-            blockModels.registerSimpleItemModel(block, model);
+            blockModels.registerSimpleItemModel(block, template);
         }
     }
 
@@ -184,24 +188,31 @@ public class ModModelProvider extends ModelProvider {
             MultiblockDefinition definition = entry.getKey();
             Block block = entry.getValue().get();
 
-            Map<MachineState, Identifier> models = new EnumMap<>(MachineState.class);
-            for (MachineState state : MachineState.values())
-                models.put(state, machineFace(blockModels, block,
-                        BlockTexturePaths.controllerFace(definition, state),
+            Map<MachineState, Identifier> fronts = new EnumMap<>(MachineState.class);
+            Map<MachineState, Identifier> templates = new EnumMap<>(MachineState.class);
+
+            for (MachineState state : MachineState.values()) {
+                Identifier front = BlockTexturePaths.controllerFace(definition, state);
+                fronts.put(state, front);
+                templates.put(state, machineFace(blockModels, block, front,
                         "_" + state.getSerializedName()));
+            }
 
-            PropertyDispatch.C1<MultiVariant, MachineState> dispatch =
-                    PropertyDispatch.initial(MultiblockControllerBlock.STATE);
+            PropertyDispatch.C2<MultiVariant, MachineState, Direction> dispatch =
+                    PropertyDispatch.initial(MultiblockControllerBlock.STATE,
+                            HorizontalDirectionalBlock.FACING);
 
             for (MachineState state : MachineState.values())
-                dispatch = dispatch.select(state, BlockModelGenerators.plainVariant(models.get(state)));
+                for (Direction facing : Direction.Plane.HORIZONTAL)
+                    dispatch = dispatch.select(state, facing,
+                            MultiVariant.of(new CustomBlockStateModelBuilder.Simple(
+                                    new DynamicBlockModel.Unbaked(
+                                            templates.get(state), fronts.get(state), facing))));
 
             blockModels.blockStateOutput.accept(
-                    MultiVariantGenerator.dispatch(block)
-                            .with(dispatch)
-                            .with(BlockModelGenerators.ROTATION_HORIZONTAL_FACING));
+                    MultiVariantGenerator.dispatch(block).with(dispatch));
 
-            blockModels.registerSimpleItemModel(block, models.get(MachineState.OFF));
+            blockModels.registerSimpleItemModel(block, templates.get(MachineState.OFF));
         }
     }
 

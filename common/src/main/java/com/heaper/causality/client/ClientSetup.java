@@ -3,6 +3,7 @@ package com.heaper.causality.client;
 import com.heaper.causality.ProjectCausality;
 import com.heaper.causality.client.appearance.AppearanceLoader;
 import com.heaper.causality.client.appearance.ComponentItemTint;
+import com.heaper.causality.client.appearance.DynamicBlockModel;
 import com.heaper.causality.client.appearance.DynamicItemModel;
 import com.heaper.causality.client.screen.ItemPortScreen;
 import com.heaper.causality.registry.ModBlocks;
@@ -12,15 +13,11 @@ import com.heaper.causality.registry.ModPorts;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.bus.api.IEventBus;
-import net.neoforged.neoforge.client.event.AddClientReloadListenersEvent;
-import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
-import net.neoforged.neoforge.client.event.RegisterItemModelsEvent;
-import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
+import net.neoforged.neoforge.client.event.*;
 import net.neoforged.neoforge.registries.DeferredBlock;
 
 import java.util.Collection;
 import java.util.List;
-import java.util.stream.Stream;
 
 public class ClientSetup {
 
@@ -32,6 +29,7 @@ public class ClientSetup {
         modEventBus.addListener(ClientSetup::onBlockTints);
         modEventBus.addListener(ClientSetup::onAddReloadListeners);
         modEventBus.addListener(ClientSetup::onRegisterItemModelTypes);
+        modEventBus.addListener(ClientSetup::onRegisterBlockStateModels);
     }
 
     private static void onRegisterMenuScreens(RegisterMenuScreensEvent event) {
@@ -47,7 +45,7 @@ public class ClientSetup {
         event.register(List.of(new ComponentTint()), blocks(ModBlocks.all().values()));
 
         CasingTint casing = new CasingTint();
-        event.register(List.of(casing), blocks(ModPorts.all().values()));
+        event.register(List.of(casing), blocks(ModPorts.allItem().values()));
         event.register(List.of(casing), blocks(ModMultiblocks.all().values()));
     }
 
@@ -57,6 +55,10 @@ public class ClientSetup {
 
     private static void onRegisterItemModelTypes(RegisterItemModelsEvent event) {
         event.register(id("material"), DynamicItemModel.Unbaked.CODEC);
+    }
+
+    private static void onRegisterBlockStateModels(RegisterBlockStateModels event) {
+        event.registerModel(id("machine_face"), DynamicBlockModel.Unbaked.CODEC);
     }
 
     private static Identifier id(String path) {

@@ -11,6 +11,12 @@
   "outputs": [
     {
       "type": "material",
+      "chance": 0.17,
+      "form": "dust",
+      "material": "silica"
+    },
+    {
+      "type": "material",
       "form": "dust",
       "material": "limestone"
     },
@@ -19,12 +25,6 @@
       "chance": 0.44,
       "form": "dust",
       "material": "limestone"
-    },
-    {
-      "type": "material",
-      "chance": 0.17,
-      "form": "dust",
-      "material": "silica"
     }
   ],
   "process": "macerator",

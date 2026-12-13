@@ -87,8 +87,8 @@ public class TextureReport {
 
         record(usages, BlockTexturePaths.casing(), Kind.BLOCK, "", true);
 
-        for (ModPorts.ItemKey key : ModPorts.all().keySet())
-            record(usages, BlockTexturePaths.port(key.size(), key.direction()),
+        for (ModPorts.ItemKey key : ModPorts.allItem().keySet())
+            record(usages, BlockTexturePaths.itemPort(key.size(), key.direction()),
                     Kind.BLOCK, "", false);
 
         for (ModPorts.FluidKey key : ModPorts.allFluid().keySet())

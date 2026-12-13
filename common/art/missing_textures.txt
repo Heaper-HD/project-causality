@@ -1,5 +1,5 @@
 MISSING TEXTURES
-11 of 407 present, 396 to draw
+20 of 415 present, 395 to draw
 
 
 == BASE (55)
@@ -1558,34 +1558,31 @@ Greyscale unless marked FULL COLOUR. Tint multiplies.
       Wet
 
 
-== BLOCK (10)
+== BLOCK (9)
 
-  block/port/fluid_huge_input.png
-      used by 5 items    FULL COLOUR
+  block/port/fluid/huge_input.png
+      used by 4 items    FULL COLOUR
 
-  block/port/fluid_huge_output.png
-      used by 5 items    FULL COLOUR
+  block/port/fluid/huge_output.png
+      used by 4 items    FULL COLOUR
 
-  block/port/fluid_large_input.png
-      used by 5 items    FULL COLOUR
+  block/port/fluid/large_input.png
+      used by 4 items    FULL COLOUR
 
-  block/port/fluid_large_output.png
-      used by 5 items    FULL COLOUR
+  block/port/fluid/large_output.png
+      used by 4 items    FULL COLOUR
 
-  block/port/fluid_small_input.png
-      used by 5 items    FULL COLOUR
+  block/port/fluid/small_input.png
+      used by 4 items    FULL COLOUR
 
-  block/port/fluid_small_output.png
-      used by 5 items    FULL COLOUR
+  block/port/fluid/small_output.png
+      used by 4 items    FULL COLOUR
 
-  block/port/fluid_standard_input.png
-      used by 5 items    FULL COLOUR
+  block/port/fluid/standard_input.png
+      used by 4 items    FULL COLOUR
 
-  block/port/fluid_standard_output.png
-      used by 5 items    FULL COLOUR
-
-  block/cast/casing.png
-      used by 3 items
+  block/port/fluid/standard_output.png
+      used by 4 items    FULL COLOUR
 
   block/casing.png
       used by 1 item

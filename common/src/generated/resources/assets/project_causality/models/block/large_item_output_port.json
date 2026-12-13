@@ -1,7 +1,7 @@
 {
   "parent": "project_causality:block/machine_face",
   "textures": {
-    "casing": "project_causality:block/casing",
-    "front": "project_causality:block/port/fluid_large_output"
+    "casing": "project_causality:block/machine/unformed",
+    "front": "project_causality:block/port/item/large_output"
   }
 }

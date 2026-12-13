@@ -1,27 +1,40 @@
 {
   "variants": {
     "facing=down": {
-      "model": "project_causality:block/standard_item_output_port",
-      "x": 90
+      "type": "project_causality:machine_face",
+      "facing": "down",
+      "front": "project_causality:block/port/item/standard_output",
+      "template": "project_causality:block/standard_item_output_port"
     },
     "facing=east": {
-      "model": "project_causality:block/standard_item_output_port",
-      "y": 90
+      "type": "project_causality:machine_face",
+      "facing": "east",
+      "front": "project_causality:block/port/item/standard_output",
+      "template": "project_causality:block/standard_item_output_port"
     },
     "facing=north": {
-      "model": "project_causality:block/standard_item_output_port"
+      "type": "project_causality:machine_face",
+      "facing": "north",
+      "front": "project_causality:block/port/item/standard_output",
+      "template": "project_causality:block/standard_item_output_port"
     },
     "facing=south": {
-      "model": "project_causality:block/standard_item_output_port",
-      "y": 180
+      "type": "project_causality:machine_face",
+      "facing": "south",
+      "front": "project_causality:block/port/item/standard_output",
+      "template": "project_causality:block/standard_item_output_port"
     },
     "facing=up": {
-      "model": "project_causality:block/standard_item_output_port",
-      "x": 270
+      "type": "project_causality:machine_face",
+      "facing": "up",
+      "front": "project_causality:block/port/item/standard_output",
+      "template": "project_causality:block/standard_item_output_port"
     },
     "facing=west": {
-      "model": "project_causality:block/standard_item_output_port",
-      "y": 270
+      "type": "project_causality:machine_face",
+      "facing": "west",
+      "front": "project_causality:block/port/item/standard_output",
+      "template": "project_causality:block/standard_item_output_port"
     }
   }
 }
